@@ -1,0 +1,136 @@
+{
+ "slug": "pl008_credit_score_factors",
+ "title": "What Actually Affects Your Credit Score? | Credit Score Explained #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "What actually decides your credit score? Five things, and one matters more than all the rest.",
+   "kicker": "MONEY QUESTION",
+   "big": "300-850",
+   "big_size": 140,
+   "sub": "your credit score",
+   "sub_at": "credit",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "5 FACTORS",
+     "color": "green",
+     "at": "five"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "A credit score shows lenders how likely you are to pay back money. FICO scores range from three hundred to eight hundred fifty. Higher is better.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "CREDIT SCORE"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "RANGE 300 - 850",
+     "at": "three",
+     "color": "gold"
+    },
+    {
+     "text": "HIGHER IS BETTER",
+     "at": "higher",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Here's how FICO weighs it. Payment history is thirty-five percent. Amounts owed is thirty percent. Length of history is fifteen percent.",
+   "kicker": "THE BIG THREE",
+   "title": "How FICO scores are weighted",
+   "fmt": "pct",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "ON-TIME PAY",
+     "value": 35,
+     "at": "thirty-five",
+     "color": "green"
+    },
+    {
+     "label": "AMOUNT OWED",
+     "value": 30,
+     "at": "thirty",
+     "color": "blue"
+    },
+    {
+     "label": "HISTORY",
+     "value": 15,
+     "at": "fifteen",
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Then new credit is ten percent, and your credit mix is the last ten percent.",
+   "kicker": "THE OTHER TWO",
+   "lines": [
+    {
+     "text": "New credit: 10%",
+     "at": "new",
+     "size": 80
+    },
+    {
+     "text": "Credit mix: 10%",
+     "at": "mix",
+     "size": 80,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "So the biggest wins are paying every bill on time and keeping your card balances low, ideally under thirty percent of your limit.",
+   "kicker": "BIGGEST WINS",
+   "lines": [
+    {
+     "text": "Pay on time, always",
+     "at": "paying",
+     "size": 74,
+     "color": "green"
+    },
+    {
+     "text": "Keep balances low",
+     "at": "keeping",
+     "size": 74,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 30,
+    "prefix": "under ",
+    "suffix": "%",
+    "at": "under",
+    "label": "of your credit limit",
+    "size": 140
+   }
+  },
+  {
+   "type": "end",
+   "text": "Good credit builds over time, so be patient. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Payment history = 35%"
+    },
+    {
+     "text": "Keep balances low",
+     "at": "builds"
+    },
+    {
+     "text": "Be patient",
+     "at": "time"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

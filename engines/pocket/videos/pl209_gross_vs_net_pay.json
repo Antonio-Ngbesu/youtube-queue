@@ -1,0 +1,127 @@
+{
+ "slug": "pl209_gross_vs_net_pay",
+ "title": "Gross vs Net Pay: Why Your Paycheck Is Smaller #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Your job offer said one number. Your paycheck says a smaller one. Here's why.",
+   "kicker": "MONEY QUESTION",
+   "big": "WHY LESS?",
+   "sub": "than the offer",
+   "sub_at": "smaller",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "GROSS vs NET",
+     "color": "green",
+     "at": "why"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Gross pay is what you earn before anything is taken out. Net pay is what actually lands in your bank.",
+   "kicker": "THE DIFFERENCE",
+   "title_lines": [
+    "GROSS vs NET"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "GROSS = BEFORE",
+     "at": "before",
+     "color": "gold"
+    },
+    {
+     "text": "NET = TAKE-HOME",
+     "at": "lands",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The gap is deductions, like income tax, social security and medicare, and things like health insurance or retirement savings.",
+   "kicker": "WHAT'S TAKEN OUT",
+   "lines": [
+    {
+     "text": "Taxes",
+     "at": "tax",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "Insurance",
+     "at": "insurance",
+     "size": 72
+    },
+    {
+     "text": "Retirement",
+     "at": "retirement",
+     "size": 72,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "For example, four thousand dollars gross might become about three thousand one hundred take home. It depends on where you live and what you choose.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "Monthly pay (example)",
+   "fmt": "money",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "GROSS",
+     "value": 4000,
+     "at": "four",
+     "color": "blue"
+    },
+    {
+     "label": "NET",
+     "value": 3100,
+     "at": "hundred",
+     "color": "green"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "Example only. Real deductions vary by state and choices."
+  },
+  {
+   "type": "stat",
+   "text": "So always build your budget on net pay, not gross.",
+   "kicker": "THE RULE",
+   "lines": [
+    {
+     "text": "Budget on",
+     "at": "budget",
+     "size": 80
+    },
+    {
+     "text": "NET pay",
+     "at": "net",
+     "size": 110,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Know your real number before you budget. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Gross = before taxes"
+    },
+    {
+     "text": "Net = what you keep",
+     "at": "budget"
+    },
+    {
+     "text": "Budget on net",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

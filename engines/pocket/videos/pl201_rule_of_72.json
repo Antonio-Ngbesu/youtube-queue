@@ -1,0 +1,146 @@
+{
+ "slug": "pl201_rule_of_72",
+ "title": "The Rule of 72: How Fast Your Money Doubles #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "How long does it take your money to double? There's a simple trick called the rule of seventy-two.",
+   "kicker": "MONEY QUESTION",
+   "big": "72",
+   "sub": "the doubling trick",
+   "sub_at": "double",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "RULE OF 72",
+     "color": "green",
+     "at": "trick"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Divide seventy-two by your yearly return. The answer is roughly how many years it takes to double.",
+   "kicker": "HOW IT WORKS",
+   "title_lines": [
+    "72 ÷ RETURN"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "= YEARS TO DOUBLE",
+     "at": "answer",
+     "color": "gold"
+    },
+    {
+     "text": "A QUICK ESTIMATE",
+     "at": "roughly",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "text": "At six percent a year, seventy-two divided by six is twelve. So one thousand dollars grows to about two thousand in twelve years.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "$1,000 at 6% a year",
+   "series": [
+    {
+     "name": "Value",
+     "color": "green",
+     "values": [
+      1000,
+      1124,
+      1262,
+      1419,
+      1594,
+      1791,
+      2012
+     ]
+    }
+   ],
+   "x_labels": [
+    "0y",
+    "6y",
+    "12y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "VALUE",
+     "series": 0
+    }
+   ],
+   "start_at": "six",
+   "end_at": "thousand",
+   "end_chip": {
+    "text": "Doubled in 12 years",
+    "at": "twelve"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 6% yearly return, compounded. Not guaranteed."
+  },
+  {
+   "type": "stat",
+   "text": "At nine percent, seventy-two divided by nine is eight. Your money doubles in about eight years.",
+   "kicker": "FASTER GROWTH",
+   "lines": [
+    {
+     "text": "72 ÷ 9 = 8",
+     "at": "divided",
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 8,
+    "suffix": " years",
+    "at": "eight",
+    "label": "to double",
+    "size": 150
+   }
+  },
+  {
+   "type": "stat",
+   "text": "It works for debt too. At twenty-four percent interest, debt you never pay down can double in just three years.",
+   "kicker": "THE WARNING",
+   "lines": [
+    {
+     "text": "72 ÷ 24 = 3",
+     "at": "twenty-four",
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 3,
+    "suffix": " years",
+    "at": "three",
+    "label": "for unpaid debt to double",
+    "size": 150
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 24% APR, no payments. For education only."
+  },
+  {
+   "type": "end",
+   "text": "Use it to see how fast money can grow. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "72 ÷ rate = years"
+    },
+    {
+     "text": "Works for savings",
+     "at": "grow"
+    },
+    {
+     "text": "And for debt",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

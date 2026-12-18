@@ -1,0 +1,78 @@
+{
+ "slug": "b01_bible_heroes",
+ "title": "Bible Heroes Quiz",
+ "topic": "Bible Heroes Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Who defeated the giant Goliath?",
+   "options": [
+    "David",
+    "Saul",
+    "Samson",
+    "Jonathan"
+   ],
+   "answer": 0,
+   "explain": "David beat Goliath with a sling and a stone. (1 Samuel 17)"
+  },
+  {
+   "q": "How many days did it rain in Noah's flood?",
+   "options": [
+    "40",
+    "7",
+    "12",
+    "100"
+   ],
+   "answer": 0,
+   "explain": "Forty days and forty nights. (Genesis 7)"
+  },
+  {
+   "q": "What swallowed Jonah?",
+   "options": [
+    "A great fish",
+    "A lion",
+    "A bear",
+    "A snake"
+   ],
+   "answer": 0,
+   "explain": "God sent a great fish. (Jonah 1)"
+  },
+  {
+   "q": "Who was thrown into the lions' den?",
+   "options": [
+    "Daniel",
+    "Joseph",
+    "Elijah",
+    "Peter"
+   ],
+   "answer": 0,
+   "explain": "God shut the lions' mouths. (Daniel 6)"
+  },
+  {
+   "q": "Who led the Israelites out of Egypt?",
+   "options": [
+    "Moses",
+    "Abraham",
+    "Noah",
+    "David"
+   ],
+   "answer": 0,
+   "explain": "Moses led God's people out. (Exodus 14)"
+  },
+  {
+   "q": "What did Esau sell to Jacob for a meal?",
+   "options": [
+    "His birthright",
+    "His coat",
+    "His sheep",
+    "His sword"
+   ],
+   "answer": 0,
+   "explain": "He sold his birthright for stew. (Genesis 25)"
+  }
+ ]
+}

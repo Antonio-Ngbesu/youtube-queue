@@ -1,0 +1,78 @@
+{
+ "slug": "b04_genesis",
+ "title": "Book of Genesis Quiz",
+ "topic": "Book of Genesis Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "What did God create on the first day?",
+   "options": [
+    "Light",
+    "Animals",
+    "People",
+    "The stars"
+   ],
+   "answer": 0,
+   "explain": "God said, let there be light. (Genesis 1)"
+  },
+  {
+   "q": "Who was the first man?",
+   "options": [
+    "Adam",
+    "Abel",
+    "Noah",
+    "Seth"
+   ],
+   "answer": 0,
+   "explain": "God formed Adam from the dust. (Genesis 2)"
+  },
+  {
+   "q": "Who killed his brother Abel?",
+   "options": [
+    "Cain",
+    "Seth",
+    "Esau",
+    "Adam"
+   ],
+   "answer": 0,
+   "explain": "Cain killed Abel in the field. (Genesis 4)"
+  },
+  {
+   "q": "Who built the ark?",
+   "options": [
+    "Noah",
+    "Abraham",
+    "Moses",
+    "Adam"
+   ],
+   "answer": 0,
+   "explain": "Noah built it as God commanded. (Genesis 6)"
+  },
+  {
+   "q": "How many sons did Jacob have?",
+   "options": [
+    "12",
+    "10",
+    "7",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "They became the twelve tribes. (Genesis 35)"
+  },
+  {
+   "q": "What did Jacob give Joseph?",
+   "options": [
+    "A colorful coat",
+    "A gold ring",
+    "A sword",
+    "A horse"
+   ],
+   "answer": 0,
+   "explain": "A coat of many colors. (Genesis 37)"
+  }
+ ]
+}

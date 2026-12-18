@@ -1,0 +1,1235 @@
+{
+ "updated": "2026-10-04",
+ "note": "Every question ever used on English Academy. Before writing a new batch, read this file and do not reuse any question text (or a trivially reworded version). After a batch is queued, append its questions and topics here and bump next_queue_number.",
+ "next_queue_number": 17,
+ "next_episode_number": 14,
+ "topics_done": [
+  {
+   "slug": "ep01_everyday_grammar",
+   "topic": "Everyday Grammar",
+   "questions": 10
+  },
+  {
+   "slug": "ep02_mixed_grammar",
+   "topic": "Mixed Grammar",
+   "questions": 25
+  },
+  {
+   "slug": "ep03_tenses",
+   "topic": "English Tenses",
+   "questions": 25
+  },
+  {
+   "slug": "ep04_prepositions",
+   "topic": "Prepositions",
+   "questions": 25
+  },
+  {
+   "slug": "ep05_vocabulary",
+   "topic": "Vocabulary",
+   "questions": 25
+  },
+  {
+   "slug": "ep06_idioms",
+   "topic": "Idioms & Phrases",
+   "questions": 25
+  },
+  {
+   "slug": "ep07_confusing_words",
+   "topic": "Confusing Words",
+   "questions": 25
+  },
+  {
+   "slug": "ep08_mixed_grammar2",
+   "topic": "Mixed Grammar",
+   "questions": 12
+  },
+  {
+   "slug": "ep09_verb_forms",
+   "topic": "Right Form of the Verb",
+   "questions": 12
+  },
+  {
+   "slug": "ep10_phrasal_verbs",
+   "topic": "Phrasal Verbs",
+   "questions": 12
+  },
+  {
+   "slug": "ep11_articles",
+   "topic": "Articles A, An, The",
+   "questions": 12
+  },
+  {
+   "slug": "ep12_modal_verbs",
+   "topic": "Modal Verbs",
+   "questions": 12
+  },
+  {
+   "slug": "ep13_used_to",
+   "topic": "Used To",
+   "questions": 12
+  }
+ ],
+ "used_questions": [
+  {
+   "q": "She ___ to work every day.",
+   "answer": "goes",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "I have lived here ___ 2019.",
+   "answer": "since",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "Which sentence is correct?",
+   "answer": "I agree.",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "There ___ many people at the party.",
+   "answer": "were",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "What is the opposite of \"expensive\"?",
+   "answer": "cheap",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "How ___ money do you have?",
+   "answer": "much",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "I'm looking forward to ___ you.",
+   "answer": "seeing",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "She is ___ honest woman.",
+   "answer": "an",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "Yesterday I ___ a great movie.",
+   "answer": "watched",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "\"I'm running late\" means...",
+   "answer": "I will be late",
+   "episode": "ep01_everyday_grammar"
+  },
+  {
+   "q": "He ___ football every Saturday.",
+   "answer": "plays",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "We ___ dinner when the phone rang.",
+   "answer": "were having",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "This is the ___ day of my life!",
+   "answer": "best",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "I don't have ___ friends here.",
+   "answer": "many",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "She can ___ three languages.",
+   "answer": "speak",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "If it rains, we ___ at home.",
+   "answer": "will stay",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "Where ___ you born?",
+   "answer": "were",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "My brother is ___ than me.",
+   "answer": "taller",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "I ___ my keys. I can't find them anywhere.",
+   "answer": "have lost",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "There isn't ___ milk in the fridge.",
+   "answer": "any",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "___ you like a cup of tea?",
+   "answer": "Would",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "The children ___ playing in the garden.",
+   "answer": "are",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "I usually ___ up at 6 o'clock.",
+   "answer": "get",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "She's afraid ___ spiders.",
+   "answer": "of",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "He told ___ a funny story.",
+   "answer": "us",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "This bag is ___.",
+   "answer": "mine",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "I've been waiting here ___ two hours.",
+   "answer": "for",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "Can you tell me where ___?",
+   "answer": "the station is",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "This book ___ by millions of people.",
+   "answer": "was read",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "You ___ smoke in the hospital. It's not allowed.",
+   "answer": "mustn't",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "I'm used to ___ early.",
+   "answer": "getting up",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "She sings ___.",
+   "answer": "beautifully",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "How ___ does this shirt cost?",
+   "answer": "much",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "He ___ to London last year.",
+   "answer": "went",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "I wish I ___ more free time.",
+   "answer": "had",
+   "episode": "ep02_mixed_grammar"
+  },
+  {
+   "q": "Look! It ___.",
+   "answer": "is raining",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I ___ breakfast every morning at 7.",
+   "answer": "eat",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "Yesterday she ___ to the market.",
+   "answer": "went",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I ___ this film three times.",
+   "answer": "have seen",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "Tomorrow we ___ our grandparents.",
+   "answer": "are visiting",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "When I arrived, the film had already ___.",
+   "answer": "started",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "She ___ in this company since 2020.",
+   "answer": "has worked",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "What ___ you doing at 8 pm last night?",
+   "answer": "were",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "Water ___ at 100 degrees Celsius.",
+   "answer": "boils",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I think it ___ tomorrow.",
+   "answer": "will rain",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "They ___ TV when the lights went out.",
+   "answer": "were watching",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "___ you ever been to Paris?",
+   "answer": "Have",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I ___ my homework yet.",
+   "answer": "haven't finished",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "Be quiet! The baby ___.",
+   "answer": "is sleeping",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "By next year, I ___ from university.",
+   "answer": "will have graduated",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "He ___ his leg while he was skiing.",
+   "answer": "broke",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "Look at those dark clouds! It ___ rain.",
+   "answer": "is going to",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I ___ here for five years now.",
+   "answer": "have lived",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "She ___ to music every evening.",
+   "answer": "listens",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "We ___ each other since we were children.",
+   "answer": "have known",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I ___ you tomorrow. I promise.",
+   "answer": "will call",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "Last night I ___ a strange dream.",
+   "answer": "had",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "He usually ___ coffee, but today he's drinking tea.",
+   "answer": "drinks",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "How long ___ you been learning English?",
+   "answer": "have",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "The train ___ at 9:15 tomorrow morning.",
+   "answer": "leaves",
+   "episode": "ep03_tenses"
+  },
+  {
+   "q": "I was born ___ 1995.",
+   "answer": "in",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "The meeting is ___ Monday.",
+   "answer": "on",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "See you ___ 6 o'clock.",
+   "answer": "at",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "She lives ___ London.",
+   "answer": "in",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "The keys are ___ my pocket.",
+   "answer": "in",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "We go to bed ___ night.",
+   "answer": "at",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "I'll call you ___ the morning.",
+   "answer": "in",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "The picture is ___ the wall.",
+   "answer": "on",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "He is good ___ math.",
+   "answer": "at",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "I'm interested ___ music.",
+   "answer": "in",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "It depends ___ the weather.",
+   "answer": "on",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "She arrived ___ the airport late.",
+   "answer": "at",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "We must finish the work ___ Friday.",
+   "answer": "by",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "I'm waiting ___ the bus.",
+   "answer": "for",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "He's married ___ my cousin.",
+   "answer": "to",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "My birthday is ___ the 5th of May.",
+   "answer": "on",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "I listen ___ music every day.",
+   "answer": "to",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "She's angry ___ me.",
+   "answer": "with",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "He walked ___ the room.",
+   "answer": "into",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "The shop is ___ the bank and the post office.",
+   "answer": "between",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "Thank you ___ your help.",
+   "answer": "for",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "I'm afraid ___ the dark.",
+   "answer": "of",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "We travelled to Cape Town ___ bus.",
+   "answer": "by",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "The book was written ___ a famous author.",
+   "answer": "by",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "The plane flew ___ the clouds.",
+   "answer": "above",
+   "episode": "ep04_prepositions"
+  },
+  {
+   "q": "What is the opposite of \"ancient\"?",
+   "answer": "modern",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"brave\"?",
+   "answer": "cowardly",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"big\"?",
+   "answer": "large",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"happy\"?",
+   "answer": "cheerful",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"arrive\"?",
+   "answer": "leave",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"begin\"?",
+   "answer": "start",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"generous\"?",
+   "answer": "selfish",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"quick\"?",
+   "answer": "fast",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"accept\"?",
+   "answer": "refuse",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"difficult\"?",
+   "answer": "hard",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"noisy\"?",
+   "answer": "quiet",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"smart\"?",
+   "answer": "intelligent",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"increase\"?",
+   "answer": "decrease",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"angry\"?",
+   "answer": "furious",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"polite\"?",
+   "answer": "rude",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"tired\"?",
+   "answer": "exhausted",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"empty\"?",
+   "answer": "full",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"scared\"?",
+   "answer": "frightened",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"borrow\"?",
+   "answer": "lend",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"rich\"?",
+   "answer": "wealthy",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"shallow\"?",
+   "answer": "deep",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"beautiful\"?",
+   "answer": "gorgeous",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"forget\"?",
+   "answer": "remember",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "Which word means the same as \"choose\"?",
+   "answer": "select",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "What is the opposite of \"succeed\"?",
+   "answer": "fail",
+   "episode": "ep05_vocabulary"
+  },
+  {
+   "q": "\"It's a piece of cake\" means...",
+   "answer": "It's very easy",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Break a leg!\" means...",
+   "answer": "Good luck!",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"I'm feeling under the weather\" means...",
+   "answer": "I feel a bit sick",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Hit the books\" means...",
+   "answer": "Study hard",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"It costs an arm and a leg\" means...",
+   "answer": "It's very expensive",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Let's call it a day\" means...",
+   "answer": "Let's stop working for today",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Once in a blue moon\" means...",
+   "answer": "Very rarely",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Let's grab a bite\" means...",
+   "answer": "Let's eat something quickly",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"I'm all ears\" means...",
+   "answer": "I'm listening carefully",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Keep an eye on my bag\" means...",
+   "answer": "Watch my bag",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Hang on a second\" means...",
+   "answer": "Wait a moment",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"What's up?\" means...",
+   "answer": "What's happening?",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"I'm broke\" means...",
+   "answer": "I have no money",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Take it easy\" means...",
+   "answer": "Relax",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Get cold feet\" means...",
+   "answer": "Become nervous and change your mind",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Spill the beans\" means...",
+   "answer": "Tell a secret",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"I'm in hot water\" means...",
+   "answer": "I'm in trouble",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"We see eye to eye\" means...",
+   "answer": "We agree",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Sleep on it\" means...",
+   "answer": "Think about it before deciding",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"The ball is in your court\" means...",
+   "answer": "It's your decision now",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Don't cut corners\" means...",
+   "answer": "Don't do a job badly to save time",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"I'm on cloud nine\" means...",
+   "answer": "I'm very happy",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"Stop beating around the bush\" means...",
+   "answer": "Say it directly",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"It's time to hit the sack\" means...",
+   "answer": "It's time to go to bed",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "\"When pigs fly\" means...",
+   "answer": "It will never happen",
+   "episode": "ep06_idioms"
+  },
+  {
+   "q": "Can you ___ me your pen?",
+   "answer": "lend",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I need to ___ my homework.",
+   "answer": "do",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "She ___ me the truth.",
+   "answer": "told",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "He ___ that he was tired.",
+   "answer": "said",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Please ___ a decision soon.",
+   "answer": "make",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I'm going to ___ a shower.",
+   "answer": "take",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "The music is too ___. Please turn it down.",
+   "answer": "loud",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Don't ___ your keys!",
+   "answer": "lose",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "___ going to the park later.",
+   "answer": "They're",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Is this ___ car?",
+   "answer": "your",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "It's ___ cold today!",
+   "answer": "too",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I'd like ___ coffees, please.",
+   "answer": "two",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "The dog wagged ___ tail.",
+   "answer": "its",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I ___ my mother on the phone yesterday.",
+   "answer": "called",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Can you ___ English?",
+   "answer": "speak",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "This coffee is ___ than yesterday's.",
+   "answer": "better",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I'll ___ you at the station at five.",
+   "answer": "meet",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Please ___ down on the chair.",
+   "answer": "sit",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "The film was really ___. I almost fell asleep.",
+   "answer": "boring",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I'm very ___ in history.",
+   "answer": "interested",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Please ___ the door. It's cold.",
+   "answer": "close",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I ___ you are right.",
+   "answer": "think",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Could you ___ me the way to the bank?",
+   "answer": "tell",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "I'm going to ___ a photo.",
+   "answer": "take",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "Can I ___ your phone for a minute?",
+   "answer": "borrow",
+   "episode": "ep07_confusing_words"
+  },
+  {
+   "q": "She ___ a doctor.",
+   "answer": "is",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "They ___ TV right now.",
+   "answer": "are watching",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "I ___ like coffee.",
+   "answer": "don't",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "___ she live here?",
+   "answer": "Does",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "We ___ in Paris last year.",
+   "answer": "were",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "This is ___ bag.",
+   "answer": "her",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "He is ___ than his brother.",
+   "answer": "older",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "There are ___ apples on the table.",
+   "answer": "some",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "I can't find ___ keys.",
+   "answer": "my",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "She ___ to school by bus.",
+   "answer": "goes",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "Did you ___ the film?",
+   "answer": "see",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "I have ___ finished my work.",
+   "answer": "just",
+   "episode": "ep08_mixed_grammar2"
+  },
+  {
+   "q": "She usually ___ tea.",
+   "answer": "drinks",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "Listen! The birds ___.",
+   "answer": "are singing",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "I ___ him yesterday.",
+   "answer": "met",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "He has ___ his homework.",
+   "answer": "done",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "They ___ football every Sunday.",
+   "answer": "play",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "I enjoy ___ books.",
+   "answer": "reading",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "She wants ___ a doctor.",
+   "answer": "to be",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "If it rains, I ___ stay home.",
+   "answer": "will",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "The letter ___ yesterday.",
+   "answer": "was sent",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "He ___ since this morning.",
+   "answer": "has been working",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "We ___ when you called.",
+   "answer": "were sleeping",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "Stop ___ that noise!",
+   "answer": "making",
+   "episode": "ep09_verb_forms"
+  },
+  {
+   "q": "\"Wake up\" means...",
+   "answer": "Stop sleeping",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Give up\" means...",
+   "answer": "Stop trying",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Look for\" means...",
+   "answer": "Try to find",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Turn off the light\" means...",
+   "answer": "Stop it",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Find out\" means...",
+   "answer": "Discover",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Put on your coat\" means...",
+   "answer": "Wear it",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Look after\" means...",
+   "answer": "Take care of",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Get up\" means...",
+   "answer": "Leave your bed",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Run out of milk\" means...",
+   "answer": "Have no milk left",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Call back\" means...",
+   "answer": "Phone again",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"The plane took off\" means...",
+   "answer": "It left the ground",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "\"Go on\" means...",
+   "answer": "Continue",
+   "episode": "ep10_phrasal_verbs"
+  },
+  {
+   "q": "I eat ___ apple every day.",
+   "answer": "an",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "___ sun is very hot today.",
+   "answer": "The",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "She speaks ___ English.",
+   "answer": "no article",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "It takes ___ hour to get there.",
+   "answer": "an",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "Wait ___ minute, please.",
+   "answer": "a",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "This is ___ best day ever!",
+   "answer": "the",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "I go to work by ___ bus.",
+   "answer": "no article",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "Is there ___ bank near here?",
+   "answer": "a",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "___ moon is bright tonight.",
+   "answer": "The",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "___ Mount Everest is very high.",
+   "answer": "no article",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "What ___ beautiful day!",
+   "answer": "a",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "Please close ___ door.",
+   "answer": "the",
+   "episode": "ep11_articles"
+  },
+  {
+   "q": "You ___ wear a seatbelt. It's the law.",
+   "answer": "must",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "___ I open the window?",
+   "answer": "May",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "You look tired. You ___ rest.",
+   "answer": "should",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "She ___ swim when she was five.",
+   "answer": "could",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "It ___ rain later. Take an umbrella.",
+   "answer": "might",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "Don't touch it! You ___ touch the stove.",
+   "answer": "mustn't",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "I ___ speak three languages.",
+   "answer": "can",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "___ you help me, please?",
+   "answer": "Could",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "We ___ hurry. We have lots of time.",
+   "answer": "don't have to",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "He ___ be home. His car is outside.",
+   "answer": "must",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "That ___ be John. He's in Spain!",
+   "answer": "can't",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "You ___ see a doctor about that cough.",
+   "answer": "should",
+   "episode": "ep12_modal_verbs"
+  },
+  {
+   "q": "I ___ play football as a child.",
+   "answer": "used to",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "Did you ___ live here?",
+   "answer": "use to",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "She ___ like coffee, but now she does.",
+   "answer": "didn't use to",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "He is used to ___ alone.",
+   "answer": "living",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "You'll soon get used to ___ here.",
+   "answer": "working",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "We ___ have a dog, but not anymore.",
+   "answer": "used to",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "It's hard to ___ used to the cold.",
+   "answer": "get",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "There ___ be a shop here.",
+   "answer": "used to",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "I'm not used to ___ spicy food.",
+   "answer": "eating",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "My dad ___ smoke, but he stopped.",
+   "answer": "used to",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "___ you use to walk to school?",
+   "answer": "Did",
+   "episode": "ep13_used_to"
+  },
+  {
+   "q": "She is used to the noise. This means...",
+   "answer": "It doesn't bother her",
+   "episode": "ep13_used_to"
+  }
+ ]
+}

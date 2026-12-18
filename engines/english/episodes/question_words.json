@@ -1,0 +1,75 @@
+{
+ "slug": "question_words",
+ "title": "Question Words",
+ "topic": "Question Words",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "___ do you live? In London.",
+   "options": [
+    "Where",
+    "When",
+    "Who",
+    "What"
+   ],
+   "answer": 0,
+   "explain": "Place = Where"
+  },
+  {
+   "q": "___ is your birthday? In May.",
+   "options": [
+    "When",
+    "Where",
+    "Who",
+    "How"
+   ],
+   "answer": 0,
+   "explain": "Time = When"
+  },
+  {
+   "q": "___ is that man? My uncle.",
+   "options": [
+    "Who",
+    "What",
+    "Where",
+    "Which"
+   ],
+   "answer": 0,
+   "explain": "Person = Who"
+  },
+  {
+   "q": "___ old are you? 25.",
+   "options": [
+    "How",
+    "What",
+    "Who",
+    "When"
+   ],
+   "answer": 0,
+   "explain": "Age = How old"
+  },
+  {
+   "q": "___ are you sad? I lost my bag.",
+   "options": [
+    "Why",
+    "Who",
+    "Where",
+    "When"
+   ],
+   "answer": 0,
+   "explain": "Reason = Why"
+  },
+  {
+   "q": "___ is your name? Sara.",
+   "options": [
+    "What",
+    "Who",
+    "Where",
+    "How"
+   ],
+   "answer": 0,
+   "explain": "Name = What"
+  }
+ ]
+}

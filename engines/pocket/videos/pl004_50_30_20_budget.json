@@ -1,0 +1,139 @@
+{
+ "slug": "pl004_50_30_20_budget",
+ "title": "The 50/30/20 Budget Rule Explained in 60 Seconds #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Where does your paycheck actually go? Try the fifty thirty twenty rule.",
+   "kicker": "MONEY QUESTION",
+   "big": "50/30/20",
+   "big_size": 130,
+   "sub": "the easy budget",
+   "sub_at": "actually",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "SIMPLE BUDGET",
+     "color": "green",
+     "at": "rule"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Split your take home pay three ways. Fifty percent for needs, thirty percent for wants, and twenty percent for savings.",
+   "kicker": "THE RULE",
+   "title_lines": [
+    "NEEDS \u00b7 WANTS",
+    "\u00b7 SAVINGS"
+   ],
+   "title_size": 90,
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "50% NEEDS",
+     "at": "needs",
+     "color": "gold"
+    },
+    {
+     "text": "30% WANTS",
+     "at": "wants",
+     "color": "gold"
+    },
+    {
+     "text": "20% SAVINGS",
+     "at": "savings",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Say you take home three thousand dollars a month. That's fifteen hundred for needs, nine hundred for wants, and six hundred to save.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "$3,000 take-home pay",
+   "fmt": "money",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "NEEDS",
+     "value": 1500,
+     "at": "fifteen",
+     "color": "blue"
+    },
+    {
+     "label": "WANTS",
+     "value": 900,
+     "at": "nine",
+     "color": "grey"
+    },
+    {
+     "label": "SAVE",
+     "value": 600,
+     "at": "six",
+     "color": "green"
+    }
+   ],
+   "note": {
+    "text": "Every dollar has a job",
+    "at": "save"
+   }
+  },
+  {
+   "type": "stat",
+   "text": "Needs are rent, groceries, bills, and minimum debt payments. Wants are eating out, streaming, and fun. Savings include building an emergency fund and paying extra on debt.",
+   "kicker": "WHAT GOES WHERE",
+   "lines": [
+    {
+     "text": "Needs: rent, food, bills",
+     "at": "rent",
+     "size": 60
+    },
+    {
+     "text": "Wants: eating out, fun",
+     "at": "eating",
+     "size": 60,
+     "color": "gold"
+    },
+    {
+     "text": "Save: emergency fund, debt",
+     "at": "emergency",
+     "size": 60,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Six hundred dollars a month adds up to seven thousand two hundred dollars saved in just one year.",
+   "kicker": "THE PAYOFF",
+   "big": {
+    "from": 0,
+    "to": 7200,
+    "prefix": "$",
+    "at": "seven",
+    "label": "saved in one year",
+    "size": 150
+   },
+   "kaching": "year"
+  },
+  {
+   "type": "end",
+   "text": "It's a starting point, so adjust it to fit your life. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "50% needs"
+    },
+    {
+     "text": "30% wants",
+     "at": "start"
+    },
+    {
+     "text": "20% savings",
+     "at": "adjust"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

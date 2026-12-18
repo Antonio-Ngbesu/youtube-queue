@@ -1,0 +1,154 @@
+{
+ "slug": "pl003_credit_card_interest",
+ "title": "Why a $1,000 Credit Card Balance Grows So Fast | Credit Card Interest #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Why does a one thousand dollar credit card balance seem to never go down? Blame interest.",
+   "kicker": "MONEY QUESTION",
+   "big": "$1,000",
+   "sub": "that never goes down",
+   "sub_at": "never",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "INTEREST",
+     "color": "green",
+     "at": "interest"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Credit cards charge interest on whatever you don't pay off. A typical rate is around twenty-four percent a year, about two percent every month.",
+   "kicker": "HOW IT WORKS",
+   "title_lines": [
+    "CARD INTEREST"
+   ],
+   "icon": "up",
+   "chips": [
+    {
+     "text": "~24% A YEAR",
+     "at": "twenty-four",
+     "color": "gold"
+    },
+    {
+     "text": "~2% EVERY MONTH",
+     "at": "two",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Two percent of one thousand dollars is twenty dollars in month one. Leave it for a year and you owe about one thousand two hundred sixty-eight.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "$1,000 at 2% a month",
+   "fmt": "money",
+   "delta": true,
+   "bars": [
+    {
+     "label": "TODAY",
+     "value": 1000,
+     "color": "grey"
+    },
+    {
+     "label": "1 YEAR",
+     "value": 1268,
+     "at": "sixty-eight",
+     "color": "red"
+    }
+   ],
+   "note": {
+    "text": "Interest on interest",
+    "at": "leave"
+   }
+  },
+  {
+   "type": "line",
+   "text": "Ignore it for five years and that balance more than triples to over three thousand two hundred dollars, without buying a single thing.",
+   "kicker": "THE SNOWBALL",
+   "title": "$1,000 left unpaid",
+   "series": [
+    {
+     "name": "Balance",
+     "color": "red",
+     "values": [
+      1000.0,
+      1268.24,
+      1608.44,
+      2039.89,
+      2587.07,
+      3281.03
+     ]
+    }
+   ],
+   "x_labels": [
+    "0y",
+    "2.5y",
+    "5y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "YOU OWE",
+     "series": 0
+    }
+   ],
+   "start_at": "ignore",
+   "end_at": "thousand",
+   "end_chip": {
+    "text": "More than 3x",
+    "at": "single"
+   },
+   "mood_end": "think",
+   "disclaimer": true,
+   "disclaimer_text": "Example: 24% APR compounding monthly. For education only."
+  },
+  {
+   "type": "stat",
+   "text": "The fix is simple. Pay the full statement balance every month, and you pay zero interest.",
+   "kicker": "THE FIX",
+   "lines": [
+    {
+     "text": "Pay in full",
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "text": "every month",
+     "at": "every",
+     "size": 70
+    }
+   ],
+   "big": {
+    "from": 24,
+    "to": 0,
+    "prefix": "$",
+    "suffix": " interest",
+    "at": "zero",
+    "label": "when you pay the full balance",
+    "size": 150
+   },
+   "kaching": "zero"
+  },
+  {
+   "type": "end",
+   "text": "Interest grows fast, so pay in full whenever you can. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Cards charge ~2%/month"
+    },
+    {
+     "text": "Unpaid balances snowball",
+     "at": "grows"
+    },
+    {
+     "text": "Pay in full = $0 interest",
+     "at": "full"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

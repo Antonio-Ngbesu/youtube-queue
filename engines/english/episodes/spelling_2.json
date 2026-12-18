@@ -1,0 +1,75 @@
+{
+ "slug": "spelling_2",
+ "title": "Spelling",
+ "topic": "Spelling",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Which spelling is correct?",
+   "options": [
+    "because",
+    "becuase",
+    "becouse",
+    "beacause"
+   ],
+   "answer": 0,
+   "explain": "b-e-c-a-u-s-e"
+  },
+  {
+   "q": "Which spelling is correct?",
+   "options": [
+    "friend",
+    "freind",
+    "frend",
+    "friand"
+   ],
+   "answer": 0,
+   "explain": "f-r-i-e-n-d"
+  },
+  {
+   "q": "Which spelling is correct?",
+   "options": [
+    "beautiful",
+    "beatiful",
+    "beautifull",
+    "butiful"
+   ],
+   "answer": 0,
+   "explain": "b-e-a-u-t-i-f-u-l"
+  },
+  {
+   "q": "Which spelling is correct?",
+   "options": [
+    "Wednesday",
+    "Wensday",
+    "Wednsday",
+    "Wedensday"
+   ],
+   "answer": 0,
+   "explain": "W-e-d-n-e-s-d-a-y"
+  },
+  {
+   "q": "Which spelling is correct?",
+   "options": [
+    "tomorrow",
+    "tommorow",
+    "tomorow",
+    "tommorrow"
+   ],
+   "answer": 0,
+   "explain": "t-o-m-o-r-r-o-w"
+  },
+  {
+   "q": "Which spelling is correct?",
+   "options": [
+    "different",
+    "diffrent",
+    "diferent",
+    "differant"
+   ],
+   "answer": 0,
+   "explain": "d-i-f-f-e-r-e-n-t"
+  }
+ ]
+}

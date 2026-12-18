@@ -1,0 +1,113 @@
+{
+ "slug": "pl206_snowball_vs_avalanche",
+ "title": "Debt Snowball vs Avalanche: Which Pays Off Debt Faster? #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "You have several debts. Which one should you pay off first? There are two famous methods.",
+   "kicker": "MONEY QUESTION",
+   "big": "2 METHODS",
+   "sub": "to kill debt",
+   "sub_at": "first",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "SNOWBALL vs AVALANCHE",
+     "color": "green",
+     "at": "methods"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The snowball: pay minimums on everything, then put extra money on the smallest balance first.",
+   "kicker": "METHOD ONE",
+   "lines": [
+    {
+     "text": "Snowball",
+     "at": "snowball",
+     "size": 96,
+     "color": "gold"
+    },
+    {
+     "text": "smallest balance first",
+     "at": "smallest",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The avalanche: pay minimums on everything, then put extra money on the highest interest rate first.",
+   "kicker": "METHOD TWO",
+   "lines": [
+    {
+     "text": "Avalanche",
+     "at": "avalanche",
+     "size": 96,
+     "color": "green"
+    },
+    {
+     "text": "highest interest first",
+     "at": "highest",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The avalanche usually saves the most money. The snowball gives you quick wins that keep you motivated.",
+   "kicker": "WHICH IS BETTER?",
+   "lines": [
+    {
+     "text": "Avalanche = less interest",
+     "at": "saves",
+     "size": 66,
+     "color": "green"
+    },
+    {
+     "text": "Snowball = quick wins",
+     "at": "quick",
+     "size": 66,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The best method is the one you'll actually stick with.",
+   "kicker": "THE TRUTH",
+   "lines": [
+    {
+     "text": "The best plan",
+     "at": "best",
+     "size": 80
+    },
+    {
+     "text": "is the one you stick with",
+     "at": "stick",
+     "size": 70,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Pick one and start today. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Snowball: smallest first"
+    },
+    {
+     "text": "Avalanche: highest rate",
+     "at": "pick"
+    },
+    {
+     "text": "Stick with it",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

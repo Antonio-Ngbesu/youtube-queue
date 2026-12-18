@@ -1,0 +1,75 @@
+{
+ "slug": "this_that",
+ "title": "This That These Those",
+ "topic": "This That These Those",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "___ apples here are red.",
+   "options": [
+    "These",
+    "This",
+    "That",
+    "It"
+   ],
+   "answer": 0,
+   "explain": "Plural + near = these"
+  },
+  {
+   "q": "Look at ___ bird up there!",
+   "options": [
+    "that",
+    "these",
+    "those",
+    "this here"
+   ],
+   "answer": 0,
+   "explain": "Singular + far = that"
+  },
+  {
+   "q": "___ is my phone in my hand.",
+   "options": [
+    "This",
+    "These",
+    "Those",
+    "They"
+   ],
+   "answer": 0,
+   "explain": "Singular + near = this"
+  },
+  {
+   "q": "Who are ___ people over there?",
+   "options": [
+    "those",
+    "this",
+    "that",
+    "these here"
+   ],
+   "answer": 0,
+   "explain": "Plural + far = those"
+  },
+  {
+   "q": "Is ___ your bag here?",
+   "options": [
+    "this",
+    "these",
+    "those",
+    "they"
+   ],
+   "answer": 0,
+   "explain": "Singular + near = this"
+  },
+  {
+   "q": "I love ___ shoes you're wearing!",
+   "options": [
+    "those",
+    "that",
+    "this",
+    "it"
+   ],
+   "answer": 0,
+   "explain": "Plural + not near me = those"
+  }
+ ]
+}

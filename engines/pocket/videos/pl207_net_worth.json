@@ -1,0 +1,126 @@
+{
+ "slug": "pl207_net_worth",
+ "title": "What Is Net Worth? Calculate Yours in 10 Seconds #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "What's your real financial score? It's not your salary. It's your net worth.",
+   "kicker": "MONEY QUESTION",
+   "big": "NET WORTH",
+   "sub": "your real score",
+   "sub_at": "score",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "NOT YOUR SALARY",
+     "color": "green",
+     "at": "salary"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Net worth is everything you own, minus everything you owe.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "OWN - OWE"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "WHAT YOU OWN",
+     "at": "own",
+     "color": "green"
+    },
+    {
+     "text": "MINUS WHAT YOU OWE",
+     "at": "owe",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Say you own twenty thousand dollars in savings and a car, and you owe twelve thousand in loans. Your net worth is eight thousand.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "Own - Owe",
+   "fmt": "money",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "OWN",
+     "value": 20000,
+     "at": "twenty",
+     "color": "green"
+    },
+    {
+     "label": "OWE",
+     "value": 12000,
+     "at": "twelve",
+     "color": "red"
+    },
+    {
+     "label": "NET WORTH",
+     "value": 8000,
+     "at": "eight",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "It can even be negative, and that's okay when you're starting out. What matters is the direction.",
+   "kicker": "DON'T PANIC",
+   "lines": [
+    {
+     "text": "Negative is okay",
+     "at": "negative",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "Watch the direction",
+     "at": "direction",
+     "size": 80,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Check it once a month. Paying off debt and saving both push it up.",
+   "kicker": "THE HABIT",
+   "lines": [
+    {
+     "text": "Check monthly",
+     "at": "month",
+     "size": 80
+    },
+    {
+     "text": "Save + pay debt = up",
+     "at": "push",
+     "size": 72,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Watch it grow over time. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Net worth = own - owe"
+    },
+    {
+     "text": "Can start negative",
+     "at": "grow"
+    },
+    {
+     "text": "Track it monthly",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

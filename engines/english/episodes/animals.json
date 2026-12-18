@@ -1,0 +1,75 @@
+{
+ "slug": "animals",
+ "title": "Animal Words",
+ "topic": "Animal Words",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "A baby cat is a...",
+   "options": [
+    "kitten",
+    "puppy",
+    "calf",
+    "chick"
+   ],
+   "answer": 0,
+   "explain": "cat = kitten"
+  },
+  {
+   "q": "A baby dog is a...",
+   "options": [
+    "puppy",
+    "kitten",
+    "lamb",
+    "foal"
+   ],
+   "answer": 0,
+   "explain": "dog = puppy"
+  },
+  {
+   "q": "Which animal gives us wool?",
+   "options": [
+    "sheep",
+    "cow",
+    "horse",
+    "pig"
+   ],
+   "answer": 0,
+   "explain": "Wool comes from sheep."
+  },
+  {
+   "q": "A baby sheep is a...",
+   "options": [
+    "lamb",
+    "calf",
+    "kid",
+    "cub"
+   ],
+   "answer": 0,
+   "explain": "sheep = lamb"
+  },
+  {
+   "q": "Which animal has a very long neck?",
+   "options": [
+    "giraffe",
+    "zebra",
+    "lion",
+    "hippo"
+   ],
+   "answer": 0,
+   "explain": "The giraffe!"
+  },
+  {
+   "q": "A group of fish is a...",
+   "options": [
+    "school",
+    "team",
+    "class",
+    "crowd"
+   ],
+   "answer": 0,
+   "explain": "A school of fish."
+  }
+ ]
+}

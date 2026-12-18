@@ -1,0 +1,152 @@
+{
+ "slug": "pl202_investment_fees",
+ "title": "How a 1% Fee Can Cost You $16,000 #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Can a tiny one percent fee really matter? Over thirty years, it can cost you thousands.",
+   "kicker": "MONEY QUESTION",
+   "big": "1%",
+   "sub": "a tiny fee?",
+   "sub_at": "tiny",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "FEES ADD UP",
+     "color": "green",
+     "at": "thousands"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Many funds charge a yearly fee, called an expense ratio. It's taken from your money every single year.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "EXPENSE RATIO"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "A YEARLY FEE",
+     "at": "yearly",
+     "color": "gold"
+    },
+    {
+     "text": "TAKEN EVERY YEAR",
+     "at": "every",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "text": "Invest ten thousand dollars for thirty years at seven percent. With a point one percent fee, you'd have about seventy-four thousand. With a one percent fee, about fifty-seven thousand.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "$10,000 for 30 years at 7%",
+   "series": [
+    {
+     "name": "0.1% fee",
+     "color": "green",
+     "values": [
+      10000,
+      13960,
+      19488,
+      27206,
+      37980,
+      53020,
+      74017
+     ]
+    },
+    {
+     "name": "1% fee",
+     "color": "grey",
+     "values": [
+      10000,
+      13382,
+      17908,
+      23966,
+      32071,
+      42919,
+      57435
+     ]
+    }
+   ],
+   "x_labels": [
+    "0y",
+    "15y",
+    "30y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "0.1% FEE",
+     "series": 0
+    },
+    {
+     "label": "1% FEE",
+     "series": 1
+    }
+   ],
+   "start_at": "invest",
+   "end_at": "fifty-seven",
+   "end_chip": {
+    "text": "Gap: about $16,600",
+    "at": "fifty-seven"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 7% return before fees. Not guaranteed."
+  },
+  {
+   "type": "stat",
+   "text": "That's over sixteen thousand dollars lost, just to fees.",
+   "kicker": "THE COST",
+   "big": {
+    "from": 0,
+    "to": 16582,
+    "prefix": "$",
+    "at": "sixteen",
+    "label": "lost to fees",
+    "size": 150
+   },
+   "kaching": "fees"
+  },
+  {
+   "type": "stat",
+   "text": "So before you invest, check the expense ratio. Lower fees mean more money stays yours.",
+   "kicker": "THE TIP",
+   "lines": [
+    {
+     "text": "Check the expense ratio",
+     "at": "check",
+     "size": 70,
+     "color": "green"
+    },
+    {
+     "text": "Lower fee = more for you",
+     "at": "lower",
+     "size": 70,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Small fees grow just like money does. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Fees are taken yearly"
+    },
+    {
+     "text": "Small % = big money",
+     "at": "grow"
+    },
+    {
+     "text": "Check before you invest",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

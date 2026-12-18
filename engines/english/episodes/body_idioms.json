@@ -1,0 +1,78 @@
+{
+ "slug": "body_idioms",
+ "title": "Body Idioms Quiz",
+ "topic": "Body Idioms",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "\"Break a leg!\" means...",
+   "options": [
+    "Good luck!",
+    "Be careful!",
+    "Go home!",
+    "Hurry up!"
+   ],
+   "answer": 0,
+   "explain": "Said before a show or test."
+  },
+  {
+   "q": "\"I'm all ears\" means...",
+   "options": [
+    "I'm listening",
+    "I'm tired",
+    "I'm hungry",
+    "I'm confused"
+   ],
+   "answer": 0,
+   "explain": "Tell me, I'm listening."
+  },
+  {
+   "q": "\"Keep an eye on my bag\" means...",
+   "options": [
+    "Watch it",
+    "Open it",
+    "Carry it",
+    "Sell it"
+   ],
+   "answer": 0,
+   "explain": "Look after it for me."
+  },
+  {
+   "q": "\"It cost an arm and a leg\" means...",
+   "options": [
+    "It was very expensive",
+    "It was cheap",
+    "It hurt",
+    "It was free"
+   ],
+   "answer": 0,
+   "explain": "Very, very expensive."
+  },
+  {
+   "q": "\"Are you pulling my leg?\" means...",
+   "options": [
+    "Are you joking?",
+    "Are you angry?",
+    "Are you sick?",
+    "Are you lost?"
+   ],
+   "answer": 0,
+   "explain": "Pull my leg means tease me."
+  },
+  {
+   "q": "\"He got cold feet\" means...",
+   "options": [
+    "He got nervous",
+    "He got sick",
+    "He got lost",
+    "He got wet"
+   ],
+   "answer": 0,
+   "explain": "Too nervous to do it."
+  }
+ ]
+}

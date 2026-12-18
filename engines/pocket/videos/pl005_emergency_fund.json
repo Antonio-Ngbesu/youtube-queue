@@ -1,0 +1,144 @@
+{
+ "slug": "pl005_emergency_fund",
+ "title": "How Big Should Your Emergency Fund Be? | Emergency Fund Explained #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "What would happen if your income stopped tomorrow? That's why you need an emergency fund.",
+   "kicker": "MONEY QUESTION",
+   "big": "$0",
+   "sub": "income tomorrow?",
+   "sub_at": "stopped",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "EMERGENCY FUND",
+     "color": "green",
+     "at": "emergency"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "An emergency fund is cash set aside only for surprises, like a job loss, a car repair, or a medical bill.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "EMERGENCY",
+    "FUND"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "CASH FOR SURPRISES",
+     "at": "surprises",
+     "color": "gold"
+    },
+    {
+     "text": "NOT FOR SHOPPING",
+     "at": "car",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "A common guideline is three to six months of expenses. If you spend two thousand five hundred a month, that's seven thousand five hundred to fifteen thousand dollars.",
+   "kicker": "HOW MUCH?",
+   "title": "$2,500/month expenses",
+   "fmt": "money",
+   "bars": [
+    {
+     "label": "1 MONTH",
+     "value": 2500,
+     "color": "grey",
+     "at": "months"
+    },
+    {
+     "label": "3 MONTHS",
+     "value": 7500,
+     "at": "seven",
+     "color": "blue"
+    },
+    {
+     "label": "6 MONTHS",
+     "value": 15000,
+     "at": "fifteen",
+     "color": "green"
+    }
+   ],
+   "note": {
+    "text": "3 to 6 months",
+    "at": "dollars"
+   }
+  },
+  {
+   "type": "stat",
+   "text": "That sounds like a lot, so start small. Your first goal can be one thousand dollars. Save fifty dollars a week and you're there in twenty weeks.",
+   "kicker": "START SMALL",
+   "lines": [
+    {
+     "text": "First goal: $1,000",
+     "size": 80,
+     "color": "gold",
+     "at": "first"
+    },
+    {
+     "text": "$50 a week",
+     "at": "fifty",
+     "size": 66
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 20,
+    "suffix": " weeks",
+    "at": "twenty",
+    "label": "to your first $1,000",
+    "size": 150
+   },
+   "kaching": "twenty"
+  },
+  {
+   "type": "stat",
+   "text": "Keep it somewhere safe and easy to reach, like a high yield savings account, separate from your spending money.",
+   "kicker": "WHERE TO KEEP IT",
+   "lines": [
+    {
+     "text": "Safe",
+     "at": "safe",
+     "size": 80,
+     "color": "green"
+    },
+    {
+     "text": "Easy to reach",
+     "at": "easy",
+     "size": 80
+    },
+    {
+     "text": "Separate from spending",
+     "at": "separate",
+     "size": 64,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "An emergency fund helps you sleep better at night. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Cash for real emergencies"
+    },
+    {
+     "text": "Aim for 3-6 months",
+     "at": "sleep"
+    },
+    {
+     "text": "Start with $1,000",
+     "at": "better"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

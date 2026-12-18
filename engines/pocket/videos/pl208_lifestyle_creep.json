@@ -1,0 +1,116 @@
+{
+ "slug": "pl208_lifestyle_creep",
+ "title": "Why Getting a Raise Doesn't Make You Richer | Lifestyle Creep #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "You got a raise. So why don't you feel any richer? Meet lifestyle creep.",
+   "kicker": "MONEY QUESTION",
+   "big": "+ RAISE",
+   "sub": "still broke?",
+   "sub_at": "richer",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "LIFESTYLE CREEP",
+     "color": "green",
+     "at": "creep"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Lifestyle creep is when your spending rises every time your income does.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "LIFESTYLE",
+    "CREEP"
+   ],
+   "icon": "up",
+   "chips": [
+    {
+     "text": "EARN MORE",
+     "at": "income",
+     "color": "green"
+    },
+    {
+     "text": "SPEND MORE",
+     "at": "spending",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Say you get a five thousand dollar raise. Spend it all, and you save nothing extra. Save half, and that's two thousand five hundred more every year.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "Extra saved per year",
+   "fmt": "money",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "SPEND IT ALL",
+     "value": 0,
+     "at": "nothing",
+     "color": "grey"
+    },
+    {
+     "label": "SAVE HALF",
+     "value": 2500,
+     "at": "hundred",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Over ten years, that's twenty-five thousand dollars, before any growth.",
+   "kicker": "OVER TIME",
+   "big": {
+    "from": 0,
+    "to": 25000,
+    "prefix": "$",
+    "at": "twenty-five",
+    "label": "in ten years",
+    "size": 150
+   },
+   "kaching": "growth"
+  },
+  {
+   "type": "stat",
+   "text": "Simple rule: when you get a raise, save at least half of it before you get used to it.",
+   "kicker": "THE RULE",
+   "lines": [
+    {
+     "text": "Save half",
+     "at": "half",
+     "size": 96,
+     "color": "green"
+    },
+    {
+     "text": "of every raise",
+     "at": "raise",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Enjoy some, save some. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Raises tempt spending"
+    },
+    {
+     "text": "Save half of every raise",
+     "at": "enjoy"
+    },
+    {
+     "text": "Enjoy the rest",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

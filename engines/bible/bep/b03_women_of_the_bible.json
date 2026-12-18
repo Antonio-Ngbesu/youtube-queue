@@ -1,0 +1,78 @@
+{
+ "slug": "b03_women_of_the_bible",
+ "title": "Women of the Bible Quiz",
+ "topic": "Women of the Bible Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Who was Abraham's wife?",
+   "options": [
+    "Sarah",
+    "Rebekah",
+    "Rachel",
+    "Leah"
+   ],
+   "answer": 0,
+   "explain": "Sarah had Isaac in her old age. (Genesis 21)"
+  },
+  {
+   "q": "Which queen saved the Jews?",
+   "options": [
+    "Esther",
+    "Jezebel",
+    "Vashti",
+    "Sheba"
+   ],
+   "answer": 0,
+   "explain": "Esther spoke to the king. (Esther 7)"
+  },
+  {
+   "q": "Who was Ruth's mother-in-law?",
+   "options": [
+    "Naomi",
+    "Rachel",
+    "Sarah",
+    "Leah"
+   ],
+   "answer": 0,
+   "explain": "Ruth said, where you go, I will go. (Ruth 1)"
+  },
+  {
+   "q": "Who was Moses' sister?",
+   "options": [
+    "Miriam",
+    "Deborah",
+    "Ruth",
+    "Esther"
+   ],
+   "answer": 0,
+   "explain": "Miriam, the prophetess. (Exodus 15)"
+  },
+  {
+   "q": "Who prayed for a son and had Samuel?",
+   "options": [
+    "Hannah",
+    "Elizabeth",
+    "Naomi",
+    "Eve"
+   ],
+   "answer": 0,
+   "explain": "God answered Hannah's prayer. (1 Samuel 1)"
+  },
+  {
+   "q": "Which woman was a judge of Israel?",
+   "options": [
+    "Deborah",
+    "Hannah",
+    "Miriam",
+    "Ruth"
+   ],
+   "answer": 0,
+   "explain": "She judged under a palm tree. (Judges 4)"
+  }
+ ]
+}

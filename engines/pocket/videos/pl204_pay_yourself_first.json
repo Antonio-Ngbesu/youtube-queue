@@ -1,0 +1,147 @@
+{
+ "slug": "pl204_pay_yourself_first",
+ "title": "Pay Yourself First: The Easiest Way to Save #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Most people save whatever is left at the end of the month. Usually, that's nothing.",
+   "kicker": "MONEY QUESTION",
+   "big": "$0 LEFT",
+   "sub": "end of the month",
+   "sub_at": "month",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "PAY YOURSELF FIRST",
+     "color": "green",
+     "at": "nothing"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Flip it. The day you get paid, move savings out first. Then spend what's left.",
+   "kicker": "THE IDEA",
+   "title_lines": [
+    "SAVE FIRST,",
+    "SPEND THE REST"
+   ],
+   "title_size": 86,
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "ON PAYDAY",
+     "at": "paid",
+     "color": "gold"
+    },
+    {
+     "text": "AUTOMATIC",
+     "at": "first",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Saving three hundred dollars a month is three thousand six hundred a year.",
+   "kicker": "SIMPLE EXAMPLE",
+   "lines": [
+    {
+     "text": "$300 every month",
+     "at": "three",
+     "size": 76
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 3600,
+    "prefix": "$",
+    "at": "six",
+    "label": "saved in one year",
+    "size": 150
+   },
+   "kaching": "year"
+  },
+  {
+   "type": "line",
+   "text": "Invest it at a seven percent average return, and in ten years it could be about fifty-two thousand dollars.",
+   "kicker": "IF YOU INVEST IT",
+   "title": "$300/month at 7% for 10 years",
+   "series": [
+    {
+     "name": "Value",
+     "color": "green",
+     "values": [
+      0,
+      3718,
+      7704,
+      11979,
+      16563,
+      21478,
+      26748,
+      32400,
+      38460,
+      44958,
+      51925
+     ]
+    }
+   ],
+   "x_labels": [
+    "0y",
+    "5y",
+    "10y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "VALUE",
+     "series": 0
+    }
+   ],
+   "start_at": "invest",
+   "end_at": "fifty-two",
+   "end_chip": {
+    "text": "You put in $36,000",
+    "at": "dollars"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 7% average return. Not guaranteed."
+  },
+  {
+   "type": "stat",
+   "text": "The trick is automatic. Set up an automatic transfer, so you never have to decide.",
+   "kicker": "THE TRICK",
+   "lines": [
+    {
+     "text": "Set up",
+     "at": "set",
+     "size": 76
+    },
+    {
+     "text": "an automatic transfer",
+     "at": "automatic",
+     "size": 76,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Small habit, big results. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Save on payday"
+    },
+    {
+     "text": "Spend what's left",
+     "at": "habit"
+    },
+    {
+     "text": "Make it automatic",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

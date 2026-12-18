@@ -1,0 +1,78 @@
+{
+ "slug": "b07_bible_numbers",
+ "title": "Bible Numbers Quiz",
+ "topic": "Bible Numbers Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "On which day did God rest?",
+   "options": [
+    "The seventh",
+    "The sixth",
+    "The first",
+    "The eighth"
+   ],
+   "answer": 0,
+   "explain": "God rested on the seventh day. (Genesis 2)"
+  },
+  {
+   "q": "How many commandments did God give Moses?",
+   "options": [
+    "10",
+    "12",
+    "7",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "The Ten Commandments. (Exodus 20)"
+  },
+  {
+   "q": "How many days was Jonah inside the fish?",
+   "options": [
+    "3",
+    "7",
+    "1",
+    "40"
+   ],
+   "answer": 0,
+   "explain": "Three days and three nights. (Jonah 1)"
+  },
+  {
+   "q": "How many years did Israel wander in the desert?",
+   "options": [
+    "40",
+    "20",
+    "7",
+    "100"
+   ],
+   "answer": 0,
+   "explain": "Forty years in the wilderness. (Numbers 14)"
+  },
+  {
+   "q": "How many days did Jesus fast?",
+   "options": [
+    "40",
+    "3",
+    "7",
+    "21"
+   ],
+   "answer": 0,
+   "explain": "Forty days in the wilderness. (Matthew 4)"
+  },
+  {
+   "q": "How many tribes did Israel have?",
+   "options": [
+    "12",
+    "10",
+    "7",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "Twelve tribes from Jacob's sons. (Genesis 49)"
+  }
+ ]
+}

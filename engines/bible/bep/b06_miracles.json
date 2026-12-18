@@ -1,0 +1,78 @@
+{
+ "slug": "b06_miracles",
+ "title": "Bible Miracles Quiz",
+ "topic": "Bible Miracles Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "How many loaves fed the 5,000?",
+   "options": [
+    "5",
+    "2",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "Five loaves and two fish. (John 6)"
+  },
+  {
+   "q": "Who walked on water toward Jesus?",
+   "options": [
+    "Peter",
+    "John",
+    "James",
+    "Andrew"
+   ],
+   "answer": 0,
+   "explain": "Peter walked, then began to sink. (Matthew 14)"
+  },
+  {
+   "q": "Whose walls fell down?",
+   "options": [
+    "Jericho",
+    "Babylon",
+    "Nineveh",
+    "Egypt"
+   ],
+   "answer": 0,
+   "explain": "After the people shouted. (Joshua 6)"
+  },
+  {
+   "q": "Lazarus was dead how many days?",
+   "options": [
+    "4",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "Jesus raised him after four days. (John 11)"
+  },
+  {
+   "q": "Who called down fire on Mount Carmel?",
+   "options": [
+    "Elijah",
+    "Elisha",
+    "Isaiah",
+    "Jeremiah"
+   ],
+   "answer": 0,
+   "explain": "God answered Elijah with fire. (1 Kings 18)"
+  },
+  {
+   "q": "Who stretched his hand over the Red Sea?",
+   "options": [
+    "Moses",
+    "Aaron",
+    "Joshua",
+    "Elijah"
+   ],
+   "answer": 0,
+   "explain": "And God parted the waters. (Exodus 14)"
+  }
+ ]
+}

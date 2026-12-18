@@ -1,0 +1,157 @@
+{
+ "slug": "pl007_five_dollars_a_day",
+ "title": "What $5 a Day Could Become in 30 Years #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Is your daily five dollar coffee really a big deal? Let's do the math.",
+   "kicker": "MONEY QUESTION",
+   "big": "$5 A DAY",
+   "big_size": 130,
+   "sub": "is it a big deal?",
+   "sub_at": "really",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "LET'S DO THE MATH",
+     "color": "green",
+     "at": "math"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Five dollars a day is about one hundred fifty dollars a month, and about one thousand eight hundred twenty-five dollars a year.",
+   "kicker": "SMALL ADDS UP",
+   "title": "$5 every day",
+   "fmt": "money",
+   "bars": [
+    {
+     "label": "DAY",
+     "value": 5,
+     "color": "grey"
+    },
+    {
+     "label": "MONTH",
+     "value": 150,
+     "at": "fifty",
+     "color": "blue"
+    },
+    {
+     "label": "YEAR",
+     "value": 1825,
+     "at": "twenty-five",
+     "color": "green"
+    }
+   ],
+   "note": {
+    "text": "Small habits, big totals",
+    "at": "year"
+   }
+  },
+  {
+   "type": "line",
+   "text": "Now invest that one hundred fifty a month at a seven percent average return. After thirty years, it could grow to about one hundred eighty-three thousand dollars.",
+   "kicker": "IF YOU INVESTED IT",
+   "title": "$150/month at 7% for 30 years",
+   "series": [
+    {
+     "name": "Invested",
+     "color": "green",
+     "values": [
+      0,
+      10739,
+      25963,
+      47544,
+      78139,
+      121511,
+      182996
+     ]
+    }
+   ],
+   "x_labels": [
+    "0y",
+    "15y",
+    "30y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "VALUE",
+     "series": 0
+    }
+   ],
+   "start_at": "invest",
+   "end_at": "eighty-three",
+   "end_chip": {
+    "text": "You put in $54,000",
+    "at": "dollars"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 7% average return, monthly compounding. Not guaranteed."
+  },
+  {
+   "type": "stat",
+   "text": "You put in fifty-four thousand dollars. Growth added about one hundred twenty-nine thousand on top.",
+   "kicker": "THE MAGIC",
+   "lines": [
+    {
+     "text": "You put in: $54,000",
+     "at": "fifty-four",
+     "size": 64
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 129000,
+    "prefix": "$",
+    "at": "twenty-nine",
+    "label": "from growth",
+    "size": 140
+   },
+   "kaching": "twenty-nine"
+  },
+  {
+   "type": "stat",
+   "text": "This isn't about never buying coffee. It's about choosing on purpose, and investing what you don't spend.",
+   "kicker": "THE POINT",
+   "lines": [
+    {
+     "text": "Enjoy your coffee",
+     "at": "never",
+     "size": 76
+    },
+    {
+     "text": "Spend on purpose",
+     "at": "choosing",
+     "size": 76,
+     "color": "gold"
+    },
+    {
+     "text": "Invest the rest",
+     "at": "investing",
+     "size": 76,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Small habits can build big wealth over time. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "$5/day = $1,825/year"
+    },
+    {
+     "text": "Invested, it can grow",
+     "at": "small"
+    },
+    {
+     "text": "Spend on purpose",
+     "at": "habits"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

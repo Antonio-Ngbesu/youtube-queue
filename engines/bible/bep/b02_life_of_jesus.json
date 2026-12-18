@@ -1,0 +1,78 @@
+{
+ "slug": "b02_life_of_jesus",
+ "title": "Life of Jesus Quiz",
+ "topic": "Life of Jesus Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Where was Jesus born?",
+   "options": [
+    "Bethlehem",
+    "Nazareth",
+    "Jerusalem",
+    "Capernaum"
+   ],
+   "answer": 0,
+   "explain": "In Bethlehem, in a manger. (Luke 2)"
+  },
+  {
+   "q": "What was Jesus' first miracle?",
+   "options": [
+    "Water into wine",
+    "Walking on water",
+    "Feeding 5,000",
+    "Calming a storm"
+   ],
+   "answer": 0,
+   "explain": "At a wedding in Cana. (John 2)"
+  },
+  {
+   "q": "Who baptized Jesus?",
+   "options": [
+    "John the Baptist",
+    "Peter",
+    "Andrew",
+    "Paul"
+   ],
+   "answer": 0,
+   "explain": "In the Jordan River. (Matthew 3)"
+  },
+  {
+   "q": "How many apostles did Jesus choose?",
+   "options": [
+    "12",
+    "7",
+    "10",
+    "70"
+   ],
+   "answer": 0,
+   "explain": "He chose twelve apostles. (Luke 6)"
+  },
+  {
+   "q": "Who betrayed Jesus?",
+   "options": [
+    "Judas Iscariot",
+    "Peter",
+    "Thomas",
+    "John"
+   ],
+   "answer": 0,
+   "explain": "For thirty pieces of silver. (Matthew 26)"
+  },
+  {
+   "q": "On which day did Jesus rise again?",
+   "options": [
+    "The third day",
+    "The first day",
+    "The seventh day",
+    "The fortieth day"
+   ],
+   "answer": 0,
+   "explain": "He rose on the third day. (1 Corinthians 15)"
+  }
+ ]
+}

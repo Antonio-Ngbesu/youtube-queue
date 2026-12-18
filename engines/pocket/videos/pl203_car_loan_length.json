@@ -1,0 +1,129 @@
+{
+ "slug": "pl203_car_loan_length",
+ "title": "Why a 72-Month Car Loan Costs You Double #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A longer car loan gives you a lower monthly payment. But look at what it really costs.",
+   "kicker": "MONEY QUESTION",
+   "big": "72 MONTHS",
+   "sub": "lower payment?",
+   "sub_at": "lower",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "CAR LOAN TRAP",
+     "color": "green",
+     "at": "costs"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Say you borrow thirty thousand dollars at seven percent. Over three years, the payment is about nine hundred twenty-six a month. Over six years, about five hundred eleven.",
+   "kicker": "SIMPLE EXAMPLE",
+   "lines": [
+    {
+     "text": "$30,000 at 7%",
+     "at": "borrow",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "3 years: ~$926/month",
+     "at": "three",
+     "size": 64
+    },
+    {
+     "text": "6 years: ~$511/month",
+     "at": "six",
+     "size": 64,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "But total interest is about three thousand three hundred on the short loan, and about six thousand eight hundred on the long one.",
+   "kicker": "TOTAL INTEREST",
+   "title": "Interest paid",
+   "fmt": "money",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "3 YEARS",
+     "value": 3347,
+     "at": "three",
+     "color": "green"
+    },
+    {
+     "label": "6 YEARS",
+     "value": 6826,
+     "at": "six",
+     "color": "red"
+    }
+   ],
+   "note": {
+    "text": "About double",
+    "at": "long"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 7% APR, fixed rate. For education only."
+  },
+  {
+   "type": "stat",
+   "text": "Longer loans also mean you can owe more than the car is worth for years.",
+   "kicker": "THE HIDDEN RISK",
+   "lines": [
+    {
+     "text": "Owe more than",
+     "at": "owe",
+     "size": 80
+    },
+    {
+     "text": "the car is worth",
+     "at": "worth",
+     "size": 80,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The fix: choose the shortest loan you can comfortably afford, or a cheaper car.",
+   "kicker": "THE FIX",
+   "lines": [
+    {
+     "text": "Shortest loan you can afford",
+     "at": "shortest",
+     "size": 64,
+     "color": "green"
+    },
+    {
+     "text": "or a cheaper car",
+     "at": "cheaper",
+     "size": 72,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Always look at the total cost. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Low payment isn't cheap"
+    },
+    {
+     "text": "Long loans cost more",
+     "at": "total"
+    },
+    {
+     "text": "Keep it short",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

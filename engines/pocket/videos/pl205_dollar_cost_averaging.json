@@ -1,0 +1,134 @@
+{
+ "slug": "pl205_dollar_cost_averaging",
+ "title": "Dollar-Cost Averaging Explained in 60 Seconds #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Scared to invest at the wrong time? There's a simple way around it.",
+   "kicker": "MONEY QUESTION",
+   "big": "WRONG TIME?",
+   "sub": "when to invest",
+   "sub_at": "wrong",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "DOLLAR-COST AVERAGING",
+     "color": "green",
+     "at": "simple"
+    }
+   ],
+   "big_size": 110
+  },
+  {
+   "type": "concept",
+   "text": "It's called dollar cost averaging. You invest the same amount on a schedule, no matter the price.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "DOLLAR-COST",
+    "AVERAGING"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "SAME AMOUNT",
+     "at": "same",
+     "color": "gold"
+    },
+    {
+     "text": "ON A SCHEDULE",
+     "at": "schedule",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Invest one hundred dollars a month. When the price is low, your hundred buys more shares. When it's high, it buys fewer.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "Shares $100 buys",
+   "fmt": "plain",
+   "grow_from_prev": false,
+   "bars": [
+    {
+     "label": "$10",
+     "value": 10,
+     "color": "blue",
+     "at": "hundred"
+    },
+    {
+     "label": "$5",
+     "value": 20,
+     "at": "low",
+     "color": "green"
+    },
+    {
+     "label": "$12",
+     "value": 8,
+     "at": "high",
+     "color": "grey"
+    }
+   ],
+   "note": {
+    "text": "Low prices = more shares",
+    "at": "more"
+   }
+  },
+  {
+   "type": "stat",
+   "text": "Over time, your average cost per share can end up lower than the average price.",
+   "kicker": "THE RESULT",
+   "lines": [
+    {
+     "text": "Average cost",
+     "at": "average",
+     "size": 80,
+     "color": "green"
+    },
+    {
+     "text": "can be lower than average price",
+     "at": "lower",
+     "size": 56
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "It doesn't guarantee a profit, but it removes the stress of timing the market.",
+   "kicker": "THE CATCH",
+   "lines": [
+    {
+     "text": "No guarantee",
+     "at": "guarantee",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "No timing stress",
+     "at": "stress",
+     "size": 80,
+     "color": "green"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "Investing involves risk. For education only."
+  },
+  {
+   "type": "end",
+   "text": "Slow and steady beats guessing. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Same $ every month"
+    },
+    {
+     "text": "Low prices buy more",
+     "at": "steady"
+    },
+    {
+     "text": "No need to time it",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

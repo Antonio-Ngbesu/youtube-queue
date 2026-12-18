@@ -1,0 +1,75 @@
+{
+ "slug": "opposites_2",
+ "title": "Opposites",
+ "topic": "Opposites",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "The opposite of 'early' is...",
+   "options": [
+    "late",
+    "fast",
+    "soon",
+    "first"
+   ],
+   "answer": 0,
+   "explain": "early / opposite: late"
+  },
+  {
+   "q": "The opposite of 'cheap' is...",
+   "options": [
+    "expensive",
+    "small",
+    "new",
+    "easy"
+   ],
+   "answer": 0,
+   "explain": "cheap / opposite: expensive"
+  },
+  {
+   "q": "The opposite of 'empty' is...",
+   "options": [
+    "full",
+    "open",
+    "clean",
+    "heavy"
+   ],
+   "answer": 0,
+   "explain": "empty / opposite: full"
+  },
+  {
+   "q": "The opposite of 'remember' is...",
+   "options": [
+    "forget",
+    "know",
+    "think",
+    "learn"
+   ],
+   "answer": 0,
+   "explain": "remember / opposite: forget"
+  },
+  {
+   "q": "The opposite of 'arrive' is...",
+   "options": [
+    "leave",
+    "stay",
+    "come",
+    "wait"
+   ],
+   "answer": 0,
+   "explain": "arrive / opposite: leave"
+  },
+  {
+   "q": "The opposite of 'noisy' is...",
+   "options": [
+    "quiet",
+    "slow",
+    "dark",
+    "soft"
+   ],
+   "answer": 0,
+   "explain": "noisy / opposite: quiet"
+  }
+ ]
+}

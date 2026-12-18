@@ -1,0 +1,162 @@
+{
+ "slug": "pl002_what_is_inflation",
+ "title": "What Is Inflation? Explained in 60 Seconds #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Why does one hundred dollars buy less every year? You're not spending more. It's inflation.",
+   "kicker": "MONEY QUESTION",
+   "big": "$100",
+   "sub": "buys less every year",
+   "sub_at": "less",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "INFLATION",
+     "color": "green",
+     "at": "inflation"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Inflation means prices slowly rise over time. So every dollar you hold buys a little less than before.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "INFLATION"
+   ],
+   "icon": "up",
+   "chips": [
+    {
+     "text": "PRICES GO UP",
+     "at": "rise",
+     "color": "gold"
+    },
+    {
+     "text": "EACH DOLLAR BUYS LESS",
+     "at": "less",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "At three percent a year, a three dollar coffee costs three dollars and nine cents next year. Then three eighteen, and it keeps climbing.",
+   "kicker": "SIMPLE EXAMPLE",
+   "title": "A $3 coffee at 3% inflation",
+   "fmt": "money2",
+   "delta": true,
+   "bars": [
+    {
+     "label": "TODAY",
+     "value": 3.0,
+     "color": "grey"
+    },
+    {
+     "label": "YEAR 1",
+     "value": 3.09,
+     "at": "nine"
+    },
+    {
+     "label": "YEAR 2",
+     "value": 3.18,
+     "at": "eighteen"
+    }
+   ],
+   "note": {
+    "text": "Small steps add up",
+    "at": "keeps"
+   }
+  },
+  {
+   "type": "line",
+   "text": "Now flip it. Keep one hundred dollars in a drawer for ten years with three percent inflation, and it only buys about seventy-four dollars worth of stuff.",
+   "kicker": "THE HIDDEN COST",
+   "title": "$100 in a drawer for 10 years",
+   "series": [
+    {
+     "name": "Buying power",
+     "color": "red",
+     "values": [
+      100.0,
+      97.09,
+      94.26,
+      91.51,
+      88.85,
+      86.26,
+      83.75,
+      81.31,
+      78.94,
+      76.64,
+      74.41
+     ]
+    }
+   ],
+   "x_labels": [
+    "0y",
+    "5y",
+    "10y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "BUYING POWER",
+     "series": 0
+    }
+   ],
+   "start_at": "keep",
+   "end_at": "seventy-four",
+   "end_chip": {
+    "text": "About 26% less",
+    "at": "seventy-four"
+   },
+   "mood_end": "think",
+   "disclaimer": true,
+   "disclaimer_text": "Example: 3% yearly inflation. For education only."
+  },
+  {
+   "type": "stat",
+   "text": "Here's a quick trick: the rule of seventy-two. Divide seventy-two by the inflation rate. At three percent, prices double in about twenty-four years.",
+   "kicker": "QUICK TRICK",
+   "lines": [
+    {
+     "text": "Rule of 72",
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "text": "72 ÷ 3 = 24",
+     "at": "divide",
+     "size": 70
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 24,
+    "suffix": " years",
+    "at": "twenty-four",
+    "label": "for prices to double",
+    "size": 160
+   },
+   "kaching": "twenty-four"
+  },
+  {
+   "type": "end",
+   "text": "That's why people try to grow their money faster than inflation. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Inflation = rising prices"
+    },
+    {
+     "text": "Cash slowly loses value",
+     "at": "grow"
+    },
+    {
+     "text": "Aim to beat inflation",
+     "at": "faster"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

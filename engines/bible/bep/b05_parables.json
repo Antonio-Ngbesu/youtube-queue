@@ -1,0 +1,78 @@
+{
+ "slug": "b05_parables",
+ "title": "Parables of Jesus Quiz",
+ "topic": "Parables of Jesus Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Who helped the hurt man on the road?",
+   "options": [
+    "A Samaritan",
+    "A priest",
+    "A Levite",
+    "A soldier"
+   ],
+   "answer": 0,
+   "explain": "The Good Samaritan showed mercy. (Luke 10)"
+  },
+  {
+   "q": "The wise man built his house on...",
+   "options": [
+    "Rock",
+    "Sand",
+    "A hill",
+    "Grass"
+   ],
+   "answer": 0,
+   "explain": "It stood firm in the storm. (Matthew 7)"
+  },
+  {
+   "q": "How many sheep did the shepherd have?",
+   "options": [
+    "100",
+    "50",
+    "12",
+    "1,000"
+   ],
+   "answer": 0,
+   "explain": "He went to find the one lost sheep. (Luke 15)"
+  },
+  {
+   "q": "What did the father do when the lost son came home?",
+   "options": [
+    "Ran to hug him",
+    "Sent him away",
+    "Made him a servant",
+    "Ignored him"
+   ],
+   "answer": 0,
+   "explain": "He ran and kissed him. (Luke 15)"
+  },
+  {
+   "q": "How many virgins were in the parable?",
+   "options": [
+    "10",
+    "12",
+    "7",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Five were wise, five were foolish. (Matthew 25)"
+  },
+  {
+   "q": "The tiny mustard seed grows into...",
+   "options": [
+    "A tree",
+    "A vine",
+    "A flower",
+    "A rock"
+   ],
+   "answer": 0,
+   "explain": "Birds rest in its branches. (Matthew 13)"
+  }
+ ]
+}

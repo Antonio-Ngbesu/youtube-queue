@@ -1,0 +1,75 @@
+{
+ "slug": "kitchen",
+ "title": "Kitchen Words",
+ "topic": "Kitchen Words",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "You boil water in a...",
+   "options": [
+    "kettle",
+    "fridge",
+    "plate",
+    "oven"
+   ],
+   "answer": 0,
+   "explain": "A kettle boils water."
+  },
+  {
+   "q": "You keep milk cold in the...",
+   "options": [
+    "fridge",
+    "sink",
+    "cupboard",
+    "oven"
+   ],
+   "answer": 0,
+   "explain": "The fridge keeps food cold."
+  },
+  {
+   "q": "You bake a cake in the...",
+   "options": [
+    "oven",
+    "fridge",
+    "sink",
+    "bowl"
+   ],
+   "answer": 0,
+   "explain": "We bake in the oven."
+  },
+  {
+   "q": "You wash dishes in the...",
+   "options": [
+    "sink",
+    "oven",
+    "fridge",
+    "kettle"
+   ],
+   "answer": 0,
+   "explain": "We wash dishes in the sink."
+  },
+  {
+   "q": "You cut bread with a...",
+   "options": [
+    "knife",
+    "spoon",
+    "fork",
+    "cup"
+   ],
+   "answer": 0,
+   "explain": "Cut with a knife."
+  },
+  {
+   "q": "You fry an egg in a...",
+   "options": [
+    "frying pan",
+    "kettle",
+    "glass",
+    "bowl"
+   ],
+   "answer": 0,
+   "explain": "Fry it in a frying pan."
+  }
+ ]
+}

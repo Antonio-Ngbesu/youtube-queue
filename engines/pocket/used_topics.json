@@ -1,0 +1,100 @@
+{
+ "topics": [
+  {
+   "n": 1,
+   "slug": "pocket_compound_interest_v2",
+   "topic": "Compound interest ($100/month at 7%)"
+  },
+  {
+   "n": 2,
+   "slug": "pl002_what_is_inflation",
+   "topic": "Inflation, buying power, Rule of 72 for prices"
+  },
+  {
+   "n": 3,
+   "slug": "pl003_credit_card_interest",
+   "topic": "Credit card interest (24% APR snowball)"
+  },
+  {
+   "n": 4,
+   "slug": "pl004_50_30_20_budget",
+   "topic": "50/30/20 budget rule"
+  },
+  {
+   "n": 5,
+   "slug": "pl005_emergency_fund",
+   "topic": "Emergency fund (3-6 months, start with $1,000)"
+  },
+  {
+   "n": 6,
+   "slug": "pl006_start_investing_early",
+   "topic": "Start investing at 25 vs 35"
+  },
+  {
+   "n": 7,
+   "slug": "pl007_five_dollars_a_day",
+   "topic": "$5 a day invested for 30 years"
+  },
+  {
+   "n": 8,
+   "slug": "pl008_credit_score_factors",
+   "topic": "Credit score factors (FICO weights)"
+  },
+  {
+   "slug": "pl101_opportunity_cost",
+   "topic": "Opportunity cost"
+  },
+  {
+   "slug": "pl102_unit_price",
+   "topic": "Unit price"
+  },
+  {
+   "slug": "pl103_sunk_cost",
+   "topic": "Sunk cost trap"
+  },
+  {
+   "slug": "pl104_late_payments",
+   "topic": "Paying bills late"
+  },
+  {
+   "slug": "pl201_rule_of_72",
+   "topic": "Rule of 72"
+  },
+  {
+   "slug": "pl202_investment_fees",
+   "topic": "Investment fees / expense ratio"
+  },
+  {
+   "slug": "pl203_car_loan_length",
+   "topic": "Car loan length"
+  },
+  {
+   "slug": "pl204_pay_yourself_first",
+   "topic": "Pay yourself first"
+  },
+  {
+   "slug": "pl205_dollar_cost_averaging",
+   "topic": "Dollar-cost averaging"
+  },
+  {
+   "slug": "pl206_snowball_vs_avalanche",
+   "topic": "Debt snowball vs avalanche"
+  },
+  {
+   "slug": "pl207_net_worth",
+   "topic": "Net worth"
+  },
+  {
+   "slug": "pl208_lifestyle_creep",
+   "topic": "Lifestyle creep"
+  },
+  {
+   "slug": "pl209_gross_vs_net_pay",
+   "topic": "Gross vs net pay"
+  },
+  {
+   "slug": "pl210_index_funds",
+   "topic": "Index funds"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "pl210_index_funds",
+ "title": "Index Funds Explained: Own 500 Companies at Once #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "What if you could own a tiny piece of five hundred companies with one purchase?",
+   "kicker": "MONEY QUESTION",
+   "big": "500",
+   "sub": "companies, one buy",
+   "sub_at": "purchase",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "INDEX FUNDS",
+     "color": "green",
+     "at": "five"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "That's an index fund. It holds every company in a market index, instead of a few picked stocks.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "INDEX FUND"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "MANY COMPANIES",
+     "at": "every",
+     "color": "gold"
+    },
+    {
+     "text": "ONE FUND",
+     "at": "fund",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "For example, an S and P five hundred fund holds about five hundred large US companies.",
+   "kicker": "EXAMPLE",
+   "lines": [
+    {
+     "text": "S&P 500 fund",
+     "at": "example",
+     "size": 84,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 500,
+    "prefix": "~",
+    "at": "hundred",
+    "label": "large US companies",
+    "size": 150
+   }
+  },
+  {
+   "type": "stat",
+   "text": "Why people like them: instant diversification, so one company failing doesn't sink you. And fees are often very low.",
+   "kicker": "WHY PEOPLE LIKE THEM",
+   "lines": [
+    {
+     "text": "Spread-out risk",
+     "at": "diversification",
+     "size": 72,
+     "color": "green"
+    },
+    {
+     "text": "Often low fees",
+     "at": "fees",
+     "size": 72,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "The catch: when the whole market drops, an index fund drops too. It's for the long term.",
+   "kicker": "THE CATCH",
+   "lines": [
+    {
+     "text": "Market drops = fund drops",
+     "at": "drops",
+     "size": 64,
+     "color": "gold"
+    },
+    {
+     "text": "Think long term",
+     "at": "long",
+     "size": 80,
+     "color": "green"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "Investing involves risk. For education only, not a recommendation."
+  },
+  {
+   "type": "end",
+   "text": "Simple, diversified, long term. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Many companies, 1 fund"
+    },
+    {
+     "text": "Spread-out risk",
+     "at": "simple"
+    },
+    {
+     "text": "Long-term tool",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

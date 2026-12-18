@@ -1,0 +1,169 @@
+{
+ "slug": "pl006_start_investing_early",
+ "title": "Start at 25 vs 35: Why 10 Years Can Cost You $280,000 #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Two friends invest the same amount every month. One starts at twenty-five, one at thirty-five. The gap is huge.",
+   "kicker": "MONEY QUESTION",
+   "big": "25 vs 35",
+   "big_size": 140,
+   "sub": "same monthly amount",
+   "sub_at": "same",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "AGE 25",
+     "color": "green",
+     "at": "twenty-five"
+    },
+    {
+     "text": "AGE 35",
+     "color": "white",
+     "at": "thirty-five"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Both put in two hundred dollars a month and earn an average of seven percent a year until age sixty-five.",
+   "kicker": "THE SETUP",
+   "title_lines": [
+    "$200 A MONTH"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "7% AVERAGE YEARLY RETURN",
+     "at": "seven",
+     "color": "gold"
+    },
+    {
+     "text": "UNTIL AGE 65",
+     "at": "sixty-five",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "text": "Watch what happens. Starting at twenty-five grows to about five hundred twenty-five thousand. Starting at thirty-five reaches about two hundred forty-four thousand.",
+   "kicker": "THE RESULT",
+   "title": "$200/month at 7% until 65",
+   "series": [
+    {
+     "name": "Start at 25",
+     "color": "green",
+     "values": [
+      0,
+      14319,
+      34617,
+      63392,
+      104185,
+      162014,
+      243994,
+      360211,
+      524963
+     ]
+    },
+    {
+     "name": "Start at 35",
+     "color": "grey",
+     "values": [
+      0,
+      0,
+      0,
+      14319,
+      34617,
+      63392,
+      104185,
+      162014,
+      243994
+     ]
+    }
+   ],
+   "x_labels": [
+    "25",
+    "45",
+    "65"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "START AT 25",
+     "series": 0
+    },
+    {
+     "label": "START AT 35",
+     "series": 1
+    }
+   ],
+   "start_at": "watch",
+   "end_at": "forty-four",
+   "end_chip": {
+    "text": "More than double",
+    "at": "forty-four"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 7% average return, monthly compounding. Not guaranteed."
+  },
+  {
+   "type": "stat",
+   "text": "The early starter only put in twenty-four thousand dollars more, but ended with about two hundred eighty thousand more.",
+   "kicker": "THE GAP",
+   "lines": [
+    {
+     "text": "Extra put in: $24,000",
+     "at": "twenty-four",
+     "size": 64
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 280000,
+    "prefix": "$",
+    "at": "eighty",
+    "label": "more at 65",
+    "size": 140
+   },
+   "kaching": "eighty"
+  },
+  {
+   "type": "stat",
+   "text": "That's compound growth. Time does the heavy lifting, so the best time to start is as early as you can.",
+   "kicker": "WHY?",
+   "lines": [
+    {
+     "text": "Time does",
+     "at": "time",
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "text": "the heavy lifting",
+     "at": "heavy",
+     "size": 80,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Even small amounts count when you start early. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Same $200 a month"
+    },
+    {
+     "text": "10 years earlier",
+     "at": "even"
+    },
+    {
+     "text": "More than double at 65",
+     "at": "small"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}
