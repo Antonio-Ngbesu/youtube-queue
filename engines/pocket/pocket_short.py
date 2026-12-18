@@ -16,6 +16,7 @@ BG = (250, 247, 240); INK = (32, 32, 38); GREEN = (30, 160, 95); GOLD = (242, 18
 GOLD_D = (190, 130, 20); RED = (226, 76, 76); GREY = (150, 150, 158); BLUE = (60, 120, 220)
 _fc = {}
 def F(path, size):
+    size = max(6, int(round(size)))
     k = (path, size)
     if k not in _fc:
         _fc[k] = ImageFont.truetype(path, size)
