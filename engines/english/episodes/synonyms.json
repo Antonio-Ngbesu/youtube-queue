@@ -1,0 +1,75 @@
+{
+ "slug": "synonyms",
+ "title": "Synonyms",
+ "topic": "Synonyms",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "Big means the same as ___.",
+   "options": [
+    "large",
+    "small",
+    "short",
+    "thin"
+   ],
+   "answer": 0,
+   "explain": "Big and large mean the same"
+  },
+  {
+   "q": "Happy means the same as ___.",
+   "options": [
+    "glad",
+    "sad",
+    "angry",
+    "tired"
+   ],
+   "answer": 0,
+   "explain": "Happy and glad mean the same"
+  },
+  {
+   "q": "Begin means the same as ___.",
+   "options": [
+    "start",
+    "finish",
+    "stop",
+    "end"
+   ],
+   "answer": 0,
+   "explain": "Begin and start mean the same"
+  },
+  {
+   "q": "Fast means the same as ___.",
+   "options": [
+    "quick",
+    "slow",
+    "late",
+    "weak"
+   ],
+   "answer": 0,
+   "explain": "Fast and quick mean the same"
+  },
+  {
+   "q": "Smart means the same as ___.",
+   "options": [
+    "clever",
+    "lazy",
+    "quiet",
+    "silly"
+   ],
+   "answer": 0,
+   "explain": "Smart and clever mean the same"
+  },
+  {
+   "q": "Shut means the same as ___.",
+   "options": [
+    "close",
+    "open",
+    "push",
+    "break"
+   ],
+   "answer": 0,
+   "explain": "Shut the door means close the door"
+  }
+ ]
+}

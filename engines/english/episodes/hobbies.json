@@ -1,0 +1,75 @@
+{
+ "slug": "hobbies",
+ "title": "Hobbies",
+ "topic": "Hobbies",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "I like to ___ football.",
+   "options": [
+    "play",
+    "do",
+    "go",
+    "make"
+   ],
+   "answer": 0,
+   "explain": "We play sports with a ball"
+  },
+  {
+   "q": "On Sundays I go ___.",
+   "options": [
+    "swimming",
+    "swim",
+    "swims",
+    "to swimming"
+   ],
+   "answer": 0,
+   "explain": "Go plus ing, go swimming"
+  },
+  {
+   "q": "She ___ yoga every morning.",
+   "options": [
+    "does",
+    "plays",
+    "goes",
+    "makes"
+   ],
+   "answer": 0,
+   "explain": "We do yoga"
+  },
+  {
+   "q": "He likes ___ books.",
+   "options": [
+    "reading",
+    "reads",
+    "readed",
+    "red"
+   ],
+   "answer": 0,
+   "explain": "Likes plus ing, likes reading"
+  },
+  {
+   "q": "They play the ___ in a band.",
+   "options": [
+    "guitar",
+    "tennis",
+    "chess",
+    "golf"
+   ],
+   "answer": 0,
+   "explain": "Play the plus an instrument"
+  },
+  {
+   "q": "My hobby is cooking. I like to ___ cakes.",
+   "options": [
+    "bake",
+    "play",
+    "drive",
+    "swim"
+   ],
+   "answer": 0,
+   "explain": "We bake cakes"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "comparatives",
+ "title": "Comparatives",
+ "topic": "Comparatives",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "An elephant is ___ than a cat.",
+   "options": [
+    "bigger",
+    "biger",
+    "more big",
+    "biggest"
+   ],
+   "answer": 0,
+   "explain": "Big becomes bigger, double the g"
+  },
+  {
+   "q": "Summer is ___ than winter.",
+   "options": [
+    "hotter",
+    "hoter",
+    "more hot",
+    "hottest"
+   ],
+   "answer": 0,
+   "explain": "Hot becomes hotter, double the t"
+  },
+  {
+   "q": "This book is ___ than that one.",
+   "options": [
+    "more interesting",
+    "interestinger",
+    "most interesting",
+    "interesting more"
+   ],
+   "answer": 0,
+   "explain": "Long adjectives use more"
+  },
+  {
+   "q": "Your test was ___ than mine.",
+   "options": [
+    "better",
+    "gooder",
+    "more good",
+    "best"
+   ],
+   "answer": 0,
+   "explain": "Good becomes better"
+  },
+  {
+   "q": "A car is ___ than a bike.",
+   "options": [
+    "faster",
+    "more fast",
+    "fastest",
+    "fastter"
+   ],
+   "answer": 0,
+   "explain": "Short adjectives add er"
+  },
+  {
+   "q": "This box is ___ than that one.",
+   "options": [
+    "heavier",
+    "heavyer",
+    "more heavy",
+    "heaviest"
+   ],
+   "answer": 0,
+   "explain": "Y changes to ier"
+  }
+ ]
+}

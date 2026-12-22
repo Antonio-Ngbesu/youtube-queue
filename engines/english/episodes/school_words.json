@@ -1,0 +1,75 @@
+{
+ "slug": "school_words",
+ "title": "School Words",
+ "topic": "School Words",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "The teacher writes on the ___.",
+   "options": [
+    "board",
+    "chair",
+    "bag",
+    "floor"
+   ],
+   "answer": 0,
+   "explain": "Teachers write on the board"
+  },
+  {
+   "q": "You draw a straight line with a ___.",
+   "options": [
+    "ruler",
+    "glue",
+    "bag",
+    "clock"
+   ],
+   "answer": 0,
+   "explain": "A ruler makes straight lines"
+  },
+  {
+   "q": "You cut paper with ___.",
+   "options": [
+    "scissors",
+    "glue",
+    "a map",
+    "chalk"
+   ],
+   "answer": 0,
+   "explain": "Scissors cut paper"
+  },
+  {
+   "q": "The person who teaches the class is the ___.",
+   "options": [
+    "teacher",
+    "student",
+    "driver",
+    "cook"
+   ],
+   "answer": 0,
+   "explain": "A teacher teaches"
+  },
+  {
+   "q": "You carry your books in your ___.",
+   "options": [
+    "bag",
+    "clock",
+    "chair",
+    "board"
+   ],
+   "answer": 0,
+   "explain": "Books go in your bag"
+  },
+  {
+   "q": "You sit on a ___ in class.",
+   "options": [
+    "chair",
+    "book",
+    "pen",
+    "map"
+   ],
+   "answer": 0,
+   "explain": "You sit on a chair"
+  }
+ ]
+}

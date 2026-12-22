@@ -1,0 +1,75 @@
+{
+ "slug": "number_words",
+ "title": "Number Words",
+ "topic": "Number Words",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "How do you spell 40?",
+   "options": [
+    "forty",
+    "fourty",
+    "fortey",
+    "fourtie"
+   ],
+   "answer": 0,
+   "explain": "Forty has no u"
+  },
+  {
+   "q": "How do you spell 12?",
+   "options": [
+    "twelve",
+    "twelf",
+    "tweleve",
+    "twelv"
+   ],
+   "answer": 0,
+   "explain": "Twelve ends in ve"
+  },
+  {
+   "q": "How do you spell 8?",
+   "options": [
+    "eight",
+    "eigth",
+    "eihgt",
+    "aight"
+   ],
+   "answer": 0,
+   "explain": "E I G H T"
+  },
+  {
+   "q": "How do you spell 15?",
+   "options": [
+    "fifteen",
+    "fiveteen",
+    "fifeteen",
+    "fiftien"
+   ],
+   "answer": 0,
+   "explain": "Five changes to fif"
+  },
+  {
+   "q": "How do you spell 90?",
+   "options": [
+    "ninety",
+    "ninty",
+    "ninedy",
+    "nintey"
+   ],
+   "answer": 0,
+   "explain": "Ninety keeps the e from nine"
+  },
+  {
+   "q": "How do you spell 100?",
+   "options": [
+    "one hundred",
+    "one hundret",
+    "one hunderd",
+    "won hundred"
+   ],
+   "answer": 0,
+   "explain": "Hundred ends in red"
+  }
+ ]
+}

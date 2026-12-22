@@ -1,0 +1,75 @@
+{
+ "slug": "countries_nationalities",
+ "title": "Countries and Nationalities",
+ "topic": "Countries and Nationalities",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "questions": [
+  {
+   "q": "She is from Spain. She is ___.",
+   "options": [
+    "Spanish",
+    "Spainish",
+    "Spanian",
+    "Spainese"
+   ],
+   "answer": 0,
+   "explain": "Spain and Spanish"
+  },
+  {
+   "q": "He is from Japan. He is ___.",
+   "options": [
+    "Japanese",
+    "Japanish",
+    "Japanian",
+    "Japaner"
+   ],
+   "answer": 0,
+   "explain": "Japan and Japanese"
+  },
+  {
+   "q": "They are from France. They are ___.",
+   "options": [
+    "French",
+    "Francish",
+    "Franchese",
+    "Francian"
+   ],
+   "answer": 0,
+   "explain": "France and French"
+  },
+  {
+   "q": "I am from Brazil. I am ___.",
+   "options": [
+    "Brazilian",
+    "Brazilish",
+    "Brazilese",
+    "Brazilan"
+   ],
+   "answer": 0,
+   "explain": "Brazil and Brazilian"
+  },
+  {
+   "q": "She is from China. She is ___.",
+   "options": [
+    "Chinese",
+    "Chinish",
+    "Chinan",
+    "Chinian"
+   ],
+   "answer": 0,
+   "explain": "China and Chinese"
+  },
+  {
+   "q": "He is from Germany. He is ___.",
+   "options": [
+    "German",
+    "Germanish",
+    "Germanese",
+    "Germanyan"
+   ],
+   "answer": 0,
+   "explain": "Germany and German"
+  }
+ ]
+}
