@@ -1,0 +1,78 @@
+{
+ "slug": "b11_book_of_acts",
+ "title": "Book of Acts Quiz",
+ "topic": "Book of Acts Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Who came upon the disciples at Pentecost?",
+   "options": [
+    "The Holy Spirit",
+    "Moses",
+    "Elijah",
+    "An angel"
+   ],
+   "answer": 0,
+   "explain": "They were all filled with the Holy Spirit. (Acts 2)"
+  },
+  {
+   "q": "Who preached to the crowd at Pentecost?",
+   "options": [
+    "Peter",
+    "Paul",
+    "Thomas",
+    "Judas"
+   ],
+   "answer": 0,
+   "explain": "Peter stood up and preached. (Acts 2)"
+  },
+  {
+   "q": "Who was blinded on the road to Damascus?",
+   "options": [
+    "Saul",
+    "Peter",
+    "Stephen",
+    "Barnabas"
+   ],
+   "answer": 0,
+   "explain": "A light from heaven blinded Saul. (Acts 9)"
+  },
+  {
+   "q": "Who was chosen to replace Judas?",
+   "options": [
+    "Matthias",
+    "Timothy",
+    "Silas",
+    "Luke"
+   ],
+   "answer": 0,
+   "explain": "The lot fell on Matthias. (Acts 1)"
+  },
+  {
+   "q": "Who was stoned for his faith in Acts 7?",
+   "options": [
+    "Stephen",
+    "James",
+    "Paul",
+    "Philip"
+   ],
+   "answer": 0,
+   "explain": "Stephen was stoned and forgave his killers. (Acts 7)"
+  },
+  {
+   "q": "Who told the Ethiopian official about Jesus?",
+   "options": [
+    "Philip",
+    "Peter",
+    "Paul",
+    "John"
+   ],
+   "answer": 0,
+   "explain": "Philip explained the Scripture and baptized him. (Acts 8)"
+  }
+ ]
+}

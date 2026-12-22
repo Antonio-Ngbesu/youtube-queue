@@ -1,0 +1,78 @@
+{
+ "slug": "b12_prophets",
+ "title": "Bible Prophets Quiz",
+ "topic": "Bible Prophets Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Who went up to heaven in a whirlwind?",
+   "options": [
+    "Elijah",
+    "Elisha",
+    "Isaiah",
+    "Jeremiah"
+   ],
+   "answer": 0,
+   "explain": "Elijah went up in a whirlwind. (2 Kings 2)"
+  },
+  {
+   "q": "Who picked up Elijah's cloak?",
+   "options": [
+    "Elisha",
+    "Samuel",
+    "Jonah",
+    "Daniel"
+   ],
+   "answer": 0,
+   "explain": "Elisha took Elijah's cloak. (2 Kings 2)"
+  },
+  {
+   "q": "Who saw a valley of dry bones?",
+   "options": [
+    "Ezekiel",
+    "Isaiah",
+    "Amos",
+    "Hosea"
+   ],
+   "answer": 0,
+   "explain": "Ezekiel saw dry bones live. (Ezekiel 37)"
+  },
+  {
+   "q": "Which boy heard God call him at night?",
+   "options": [
+    "Samuel",
+    "Jeremiah",
+    "David",
+    "Joel"
+   ],
+   "answer": 0,
+   "explain": "God called Samuel in the night. (1 Samuel 3)"
+  },
+  {
+   "q": "Who explained King Nebuchadnezzar's dream?",
+   "options": [
+    "Daniel",
+    "Joseph",
+    "Jonah",
+    "Elijah"
+   ],
+   "answer": 0,
+   "explain": "God showed Daniel the king's dream. (Daniel 2)"
+  },
+  {
+   "q": "Whose donkey spoke to him?",
+   "options": [
+    "Balaam",
+    "Gideon",
+    "Samson",
+    "Aaron"
+   ],
+   "answer": 0,
+   "explain": "The Lord opened the donkey's mouth. (Numbers 22)"
+  }
+ ]
+}

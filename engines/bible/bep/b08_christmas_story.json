@@ -1,0 +1,78 @@
+{
+ "slug": "b08_christmas_story",
+ "title": "Christmas Story Quiz",
+ "topic": "Christmas Story Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Which angel visited Mary?",
+   "options": [
+    "Gabriel",
+    "Michael",
+    "Samuel",
+    "Daniel"
+   ],
+   "answer": 0,
+   "explain": "The angel Gabriel was sent to Mary. (Luke 1)"
+  },
+  {
+   "q": "Where was baby Jesus laid?",
+   "options": [
+    "In a manger",
+    "In a cradle",
+    "In a basket",
+    "In a boat"
+   ],
+   "answer": 0,
+   "explain": "Mary laid him in a manger. (Luke 2)"
+  },
+  {
+   "q": "Who heard the news from angels that night?",
+   "options": [
+    "Shepherds",
+    "Fishermen",
+    "Soldiers",
+    "Priests"
+   ],
+   "answer": 0,
+   "explain": "Angels appeared to shepherds in the fields. (Luke 2)"
+  },
+  {
+   "q": "What led the wise men to Jesus?",
+   "options": [
+    "A star",
+    "A cloud",
+    "A dove",
+    "A river"
+   ],
+   "answer": 0,
+   "explain": "They followed his star. (Matthew 2)"
+  },
+  {
+   "q": "Who was king in Judea when Jesus was born?",
+   "options": [
+    "Herod",
+    "David",
+    "Saul",
+    "Solomon"
+   ],
+   "answer": 0,
+   "explain": "Jesus was born in the days of King Herod. (Matthew 2)"
+  },
+  {
+   "q": "Who was Mary engaged to?",
+   "options": [
+    "Joseph",
+    "Zechariah",
+    "Simeon",
+    "Peter"
+   ],
+   "answer": 0,
+   "explain": "Mary was pledged to marry Joseph. (Matthew 1)"
+  }
+ ]
+}

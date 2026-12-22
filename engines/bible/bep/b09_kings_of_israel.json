@@ -1,0 +1,78 @@
+{
+ "slug": "b09_kings_of_israel",
+ "title": "Kings of Israel Quiz",
+ "topic": "Kings of Israel Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Who was Israel's first king?",
+   "options": [
+    "Saul",
+    "David",
+    "Solomon",
+    "Samuel"
+   ],
+   "answer": 0,
+   "explain": "Samuel anointed Saul as the first king. (1 Samuel 10)"
+  },
+  {
+   "q": "What did Solomon ask God for?",
+   "options": [
+    "Wisdom",
+    "Riches",
+    "Long life",
+    "Victory"
+   ],
+   "answer": 0,
+   "explain": "Solomon asked for a wise heart. (1 Kings 3)"
+  },
+  {
+   "q": "Who anointed young David as king?",
+   "options": [
+    "Samuel",
+    "Nathan",
+    "Elijah",
+    "Moses"
+   ],
+   "answer": 0,
+   "explain": "Samuel anointed David with oil. (1 Samuel 16)"
+  },
+  {
+   "q": "Which king built the temple in Jerusalem?",
+   "options": [
+    "Solomon",
+    "David",
+    "Saul",
+    "Ahab"
+   ],
+   "answer": 0,
+   "explain": "Solomon built the house of the Lord. (1 Kings 6)"
+  },
+  {
+   "q": "Who was King David's father?",
+   "options": [
+    "Jesse",
+    "Saul",
+    "Boaz",
+    "Abraham"
+   ],
+   "answer": 0,
+   "explain": "David was the youngest son of Jesse. (1 Samuel 16)"
+  },
+  {
+   "q": "Which queen was married to King Ahab?",
+   "options": [
+    "Jezebel",
+    "Esther",
+    "Ruth",
+    "Sheba"
+   ],
+   "answer": 0,
+   "explain": "Ahab married Jezebel. (1 Kings 16)"
+  }
+ ]
+}

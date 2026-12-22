@@ -1,0 +1,78 @@
+{
+ "slug": "b14_bible_animals",
+ "title": "Bible Animals Quiz",
+ "topic": "Bible Animals Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Which animal tempted Eve?",
+   "options": [
+    "A serpent",
+    "A lion",
+    "A raven",
+    "A goat"
+   ],
+   "answer": 0,
+   "explain": "The serpent deceived Eve. (Genesis 3)"
+  },
+  {
+   "q": "Which bird did Noah send out first?",
+   "options": [
+    "A raven",
+    "A dove",
+    "An eagle",
+    "A sparrow"
+   ],
+   "answer": 0,
+   "explain": "Noah first sent out a raven. (Genesis 8)"
+  },
+  {
+   "q": "What did Jesus ride into Jerusalem?",
+   "options": [
+    "A donkey",
+    "A horse",
+    "A camel",
+    "An ox"
+   ],
+   "answer": 0,
+   "explain": "Jesus rode in on a donkey. (Matthew 21)"
+  },
+  {
+   "q": "What did Abraham offer instead of Isaac?",
+   "options": [
+    "A ram",
+    "A goat",
+    "A bull",
+    "A dove"
+   ],
+   "answer": 0,
+   "explain": "God provided a ram caught in a bush. (Genesis 22)"
+  },
+  {
+   "q": "Which birds fed Elijah by the brook?",
+   "options": [
+    "Ravens",
+    "Doves",
+    "Eagles",
+    "Sparrows"
+   ],
+   "answer": 0,
+   "explain": "Ravens brought him bread and meat. (1 Kings 17)"
+  },
+  {
+   "q": "Into which animals did Jesus send demons?",
+   "options": [
+    "Pigs",
+    "Sheep",
+    "Goats",
+    "Fish"
+   ],
+   "answer": 0,
+   "explain": "The demons went into a herd of pigs. (Mark 5)"
+  }
+ ]
+}

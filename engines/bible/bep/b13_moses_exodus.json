@@ -1,0 +1,78 @@
+{
+ "slug": "b13_moses_exodus",
+ "title": "Moses and the Exodus Quiz",
+ "topic": "Moses and the Exodus Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Where was baby Moses hidden?",
+   "options": [
+    "In a basket",
+    "In a cave",
+    "In a well",
+    "In a tent"
+   ],
+   "answer": 0,
+   "explain": "In a basket among the reeds. (Exodus 2)"
+  },
+  {
+   "q": "Who adopted baby Moses?",
+   "options": [
+    "Pharaoh's daughter",
+    "Pharaoh's wife",
+    "Miriam",
+    "Ruth"
+   ],
+   "answer": 0,
+   "explain": "Pharaoh's daughter raised him. (Exodus 2)"
+  },
+  {
+   "q": "How did God first appear to Moses?",
+   "options": [
+    "A burning bush",
+    "A rainbow",
+    "A dove",
+    "A dream"
+   ],
+   "answer": 0,
+   "explain": "In a bush that kept burning. (Exodus 3)"
+  },
+  {
+   "q": "Who spoke for Moses to Pharaoh?",
+   "options": [
+    "Aaron",
+    "Joshua",
+    "Caleb",
+    "Jethro"
+   ],
+   "answer": 0,
+   "explain": "Aaron, his brother, spoke for him. (Exodus 4)"
+  },
+  {
+   "q": "How many plagues struck Egypt?",
+   "options": [
+    "10",
+    "7",
+    "12",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "Ten plagues, ending with the firstborn. (Exodus 12)"
+  },
+  {
+   "q": "What bread fell from heaven in the desert?",
+   "options": [
+    "Manna",
+    "Figs",
+    "Grapes",
+    "Fish"
+   ],
+   "answer": 0,
+   "explain": "God sent manna every morning. (Exodus 16)"
+  }
+ ]
+}

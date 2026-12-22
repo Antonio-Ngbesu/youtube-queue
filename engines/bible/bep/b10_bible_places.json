@@ -1,0 +1,78 @@
+{
+ "slug": "b10_bible_places",
+ "title": "Bible Places Quiz",
+ "topic": "Bible Places Quiz",
+ "level": "Beginner",
+ "timer_seconds": 4,
+ "shuffle": true,
+ "intro": "",
+ "outro": "",
+ "questions": [
+  {
+   "q": "Where did Adam and Eve first live?",
+   "options": [
+    "Eden",
+    "Egypt",
+    "Babylon",
+    "Jericho"
+   ],
+   "answer": 0,
+   "explain": "God placed Adam in Eden. (Genesis 2)"
+  },
+  {
+   "q": "Where did Moses receive the law?",
+   "options": [
+    "Mount Sinai",
+    "Mount Carmel",
+    "Mount Zion",
+    "Mount Tabor"
+   ],
+   "answer": 0,
+   "explain": "The law was given at Sinai. (Exodus 19)"
+  },
+  {
+   "q": "Which town did Jesus grow up in?",
+   "options": [
+    "Nazareth",
+    "Bethlehem",
+    "Rome",
+    "Jericho"
+   ],
+   "answer": 0,
+   "explain": "Jesus grew up in Nazareth. (Luke 2)"
+  },
+  {
+   "q": "In which river was Jesus baptized?",
+   "options": [
+    "The Jordan",
+    "The Nile",
+    "The Euphrates",
+    "The Tigris"
+   ],
+   "answer": 0,
+   "explain": "Jesus was baptized in the Jordan. (Mark 1)"
+  },
+  {
+   "q": "Which city did God send Jonah to?",
+   "options": [
+    "Nineveh",
+    "Tarshish",
+    "Babylon",
+    "Jerusalem"
+   ],
+   "answer": 0,
+   "explain": "God told Jonah to go to Nineveh. (Jonah 1)"
+  },
+  {
+   "q": "Where did people build a tower to the sky?",
+   "options": [
+    "Babel",
+    "Jericho",
+    "Sodom",
+    "Nazareth"
+   ],
+   "answer": 0,
+   "explain": "The tower of Babel. (Genesis 11)"
+  }
+ ]
+}
