@@ -1,0 +1,124 @@
+{
+ "slug": "pl222_dividends",
+ "title": "What Is a Dividend? How Stocks Can Pay You Cash #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Some companies pay you just for owning their stock. It's called a dividend.",
+   "kicker": "MONEY QUESTION",
+   "big": "GET PAID",
+   "sub": "for owning stock",
+   "sub_at": "owning",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "DIVIDENDS",
+     "color": "green",
+     "at": "dividend"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "A dividend is a slice of company profits paid to shareholders, often every quarter.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "DIVIDEND"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "SHARE OF PROFITS",
+     "at": "profits",
+     "color": "gold"
+    },
+    {
+     "text": "OFTEN QUARTERLY",
+     "at": "quarter",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Example: you own one hundred shares at fifty dollars each, five thousand dollars in total. The company pays fifty cents a share every quarter.",
+   "kicker": "EXAMPLE",
+   "lines": [
+    {
+     "text": "100 shares × $50",
+     "at": "hundred",
+     "size": 72
+    },
+    {
+     "text": "$0.50 per share, quarterly",
+     "at": "cents",
+     "size": 62,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "That's fifty dollars a quarter, or two hundred dollars a year. A four percent dividend yield.",
+   "kicker": "THE PAYOUT",
+   "lines": [
+    {
+     "text": "$50 a quarter",
+     "at": "quarter",
+     "size": 72
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 200,
+    "prefix": "$",
+    "suffix": "/yr",
+    "at": "two",
+    "label": "4% dividend yield",
+    "size": 150
+   },
+   "kaching": "two",
+   "disclaimer": true,
+   "disclaimer_text": "Example numbers. Dividends can be cut or stopped."
+  },
+  {
+   "type": "stat",
+   "text": "Dividends aren't guaranteed. Companies can cut them, and the stock price can still fall. Many investors reinvest them to buy more shares.",
+   "kicker": "GOOD TO KNOW",
+   "lines": [
+    {
+     "text": "Not guaranteed",
+     "at": "guaranteed",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "Can be reinvested",
+     "at": "reinvest",
+     "size": 76,
+     "color": "green"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "For education only. Not a recommendation."
+  },
+  {
+   "type": "end",
+   "text": "Own shares, share the profits. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Part of company profits"
+    },
+    {
+     "text": "Often paid quarterly",
+     "at": "Own"
+    },
+    {
+     "text": "Not guaranteed",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

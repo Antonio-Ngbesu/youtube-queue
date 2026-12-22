@@ -1,0 +1,123 @@
+{
+ "slug": "pl214_how_credit_cards_make_money",
+ "title": "How Credit Card Companies Make Money (Even If You Pay in Full) #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Credit cards give you points and cash back. So how do credit card companies make so much money?",
+   "kicker": "MONEY QUESTION",
+   "big": "HOW?",
+   "sub": "do card companies profit",
+   "sub_at": "money",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "3 WAYS",
+     "color": "green",
+     "at": "companies"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Number one: interest. Carry a balance, and you pay interest on it, often at high rates.",
+   "kicker": "WAY 1",
+   "lines": [
+    {
+     "text": "Interest",
+     "at": "interest",
+     "size": 100,
+     "color": "red"
+    },
+    {
+     "text": "on unpaid balances",
+     "at": "balance",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Number two: swipe fees. Every time you pay, the store pays a small cut. At an example two percent, a hundred dollar purchase sends two dollars to the card network and banks.",
+   "kicker": "WAY 2",
+   "lines": [
+    {
+     "text": "Swipe fees",
+     "at": "swipe",
+     "size": 96,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 2,
+    "prefix": "$",
+    "at": "two",
+    "label": "from a $100 purchase",
+    "size": 170
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example rate. Real swipe fees vary."
+  },
+  {
+   "type": "stat",
+   "text": "Number three: fees. Late fees, annual fees, cash advance fees and foreign transaction fees.",
+   "kicker": "WAY 3",
+   "lines": [
+    {
+     "text": "Late fees",
+     "at": "late",
+     "size": 70
+    },
+    {
+     "text": "Annual fees",
+     "at": "annual",
+     "size": 70
+    },
+    {
+     "text": "Cash advance fees",
+     "at": "cash",
+     "size": 70,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "So if you pay in full and on time, you skip the interest and fees. The store still pays its swipe fee.",
+   "kicker": "THE LESSON",
+   "lines": [
+    {
+     "text": "Pay in full",
+     "at": "full",
+     "size": 90,
+     "color": "green"
+    },
+    {
+     "text": "Pay on time",
+     "at": "time",
+     "size": 90,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Use the card, don't let it use you. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Interest"
+    },
+    {
+     "text": "Swipe fees",
+     "at": "Use"
+    },
+    {
+     "text": "Fees",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

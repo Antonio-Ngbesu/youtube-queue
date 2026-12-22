@@ -157,7 +157,8 @@ def r_stat(p, t, T, at, img, d):
             txt = f"{b.get('prefix', '')}{v:,.{dec}f}{b.get('suffix', '')}"
             glow_text(img, (W / 2, 860), txt, b.get("size", 170), NEON)
             if b.get("label"): d.text((W / 2, 990), b["label"], font=F(FB, 48), fill=MUTED, anchor="mm")
-    stickman(img, W / 2, 1230, 105, cheer(t) if b and t > at(b.get("at", "")) + 1 else idle(t), "smile")
+    sx = 950 if p.get("disclaimer") else W / 2  # keep the disclaimer line clear of the stickman
+    stickman(img, sx, 1230, 105, cheer(t) if b and t > at(b.get("at", "")) + 1 else idle(t), "smile", look=-1 if p.get("disclaimer") else 0)
 
 def r_end(p, t, T, at, img, d):
     for i, r in enumerate(p["rows"]):

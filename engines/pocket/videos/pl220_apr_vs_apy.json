@@ -1,0 +1,124 @@
+{
+ "slug": "pl220_apr_vs_apy",
+ "title": "APR vs APY: Why 24% Can Really Be 26.8% #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Why can a twenty-four percent rate actually cost you closer to twenty-seven percent?",
+   "kicker": "MONEY QUESTION",
+   "big": "24%",
+   "sub": "or really 26.8%?",
+   "sub_at": "actually",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "APR vs APY",
+     "color": "green",
+     "at": "twenty-seven"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "APR is the yearly rate before compounding. APY includes compounding, the interest on interest.",
+   "kicker": "THE DIFFERENCE",
+   "lines": [
+    {
+     "text": "APR: simple yearly rate",
+     "at": "before",
+     "size": 62,
+     "color": "gold"
+    },
+    {
+     "text": "APY: with compounding",
+     "at": "compounding",
+     "size": 62,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "A card at twenty-four percent APR, compounded monthly, works out to about twenty-six point eight percent APY.",
+   "kicker": "ON DEBT",
+   "lines": [
+    {
+     "text": "24% APR",
+     "at": "card",
+     "size": 90
+    }
+   ],
+   "big": {
+    "from": 24,
+    "to": 26.8,
+    "suffix": "%",
+    "at": "twenty-six",
+    "decimals": 1,
+    "label": "effective yearly rate (APY)",
+    "size": 160
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example rates, monthly compounding."
+  },
+  {
+   "type": "stat",
+   "text": "Savings work the same way. Four percent compounded monthly is about four point zero seven percent APY.",
+   "kicker": "ON SAVINGS",
+   "lines": [
+    {
+     "text": "4% APR",
+     "at": "four",
+     "size": 90
+    }
+   ],
+   "big": {
+    "from": 4,
+    "to": 4.07,
+    "suffix": "%",
+    "at": "zero",
+    "decimals": 2,
+    "label": "APY",
+    "size": 160
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example rates, monthly compounding."
+  },
+  {
+   "type": "stat",
+   "text": "Banks often show APR on loans and APY on savings. Compare APY to APY when you can.",
+   "kicker": "THE LESSON",
+   "lines": [
+    {
+     "text": "Compare",
+     "at": "compare",
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "text": "like with like",
+     "at": "when",
+     "size": 80,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Know which rate you're looking at. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "APR: before compounding"
+    },
+    {
+     "text": "APY: after compounding",
+     "at": "Know"
+    },
+    {
+     "text": "Compare like with like",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "pl217_extra_loan_payments",
+ "title": "What $100 Extra a Month Does to a $20,000 Loan #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "What happens if you pay just one hundred dollars extra each month on a loan?",
+   "kicker": "MONEY QUESTION",
+   "big": "+$100",
+   "sub": "a month, extra",
+   "sub_at": "extra",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "ON A LOAN",
+     "color": "green",
+     "at": "loan"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Example: a twenty thousand dollar loan at six percent for ten years. The payment is about two hundred twenty-two dollars a month.",
+   "kicker": "THE SETUP",
+   "title_lines": [
+    "$20,000 LOAN"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "6% FOR 10 YEARS",
+     "at": "six",
+     "color": "gold"
+    },
+    {
+     "text": "~$222 A MONTH",
+     "at": "twenty-two",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Paid as planned, you'd pay about six thousand six hundred forty-five dollars in interest.",
+   "kicker": "AS PLANNED",
+   "lines": [
+    {
+     "text": "Total interest",
+     "at": "interest",
+     "size": 80
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 6645,
+    "prefix": "$",
+    "at": "six",
+    "label": "over 10 years",
+    "size": 150
+   }
+  },
+  {
+   "type": "bars",
+   "text": "Add one hundred extra each month and interest drops to about four thousand dollars. You save about two thousand six hundred thirty-seven, and finish forty-five months early.",
+   "kicker": "WITH $100 EXTRA",
+   "title": "Total interest paid",
+   "bars": [
+    {
+     "label": "As planned",
+     "value": 6645,
+     "at": "add",
+     "color": "red"
+    },
+    {
+     "label": "+$100/mo",
+     "value": 4008,
+     "at": "four",
+     "color": "green"
+    }
+   ],
+   "fmt": "money",
+   "delta": true,
+   "grow_from_prev": false,
+   "note": {
+    "text": "Done 45 months early",
+    "at": "forty-five"
+   }
+  },
+  {
+   "type": "stat",
+   "text": "Extra money goes straight to the principal, so less interest builds up. Just check your loan has no prepayment penalty.",
+   "kicker": "WHY IT WORKS",
+   "lines": [
+    {
+     "text": "Extra hits principal",
+     "at": "principal",
+     "size": 70,
+     "color": "green"
+    },
+    {
+     "text": "Check for penalties",
+     "at": "penalty",
+     "size": 66,
+     "color": "gold"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "Example: 6% fixed rate, extra paid to principal."
+  },
+  {
+   "type": "end",
+   "text": "Small extra payments add up. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "+$100 a month"
+    },
+    {
+     "text": "Save about $2,637",
+     "at": "Small"
+    },
+    {
+     "text": "Done 45 months early",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

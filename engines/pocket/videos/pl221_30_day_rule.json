@@ -1,0 +1,117 @@
+{
+ "slug": "pl221_30_day_rule",
+ "title": "The 30-Day Rule That Stops Impulse Buying #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "You see something you want, and you want it now. Try this simple rule before you buy.",
+   "kicker": "MONEY QUESTION",
+   "big": "WANT IT NOW?",
+   "sub": "try this first",
+   "sub_at": "rule",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "30-DAY RULE",
+     "color": "green",
+     "at": "simple"
+    }
+   ],
+   "big_size": 120
+  },
+  {
+   "type": "concept",
+   "text": "The thirty-day rule: when you want a non-essential item, write it down and wait thirty days.",
+   "kicker": "THE RULE",
+   "title_lines": [
+    "WAIT 30 DAYS"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "WRITE IT DOWN",
+     "at": "write",
+     "color": "gold"
+    },
+    {
+     "text": "WAIT, THEN DECIDE",
+     "at": "wait",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "After a month, the urge often fades. If you still want it and can afford it, buy it guilt free.",
+   "kicker": "AFTER 30 DAYS",
+   "lines": [
+    {
+     "text": "Urge fades?",
+     "at": "fades",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "Still want it? Buy it",
+     "at": "still",
+     "size": 70,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "For smaller items, a twenty-four hour pause works too. Unsubscribe from store emails and turn off saved card details to slow down.",
+   "kicker": "EXTRA TIPS",
+   "lines": [
+    {
+     "text": "24-hour pause",
+     "at": "twenty-four",
+     "size": 76,
+     "color": "green"
+    },
+    {
+     "text": "Unsubscribe from deals",
+     "at": "unsubscribe",
+     "size": 62
+    },
+    {
+     "text": "Remove saved cards",
+     "at": "saved",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "It's not about never buying. It's about buying on purpose.",
+   "kicker": "THE LESSON",
+   "lines": [
+    {
+     "text": "Buy on purpose",
+     "at": "purpose",
+     "size": 96,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Wait first, then decide. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Write it down"
+    },
+    {
+     "text": "Wait 30 days",
+     "at": "Wait"
+    },
+    {
+     "text": "Buy on purpose",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

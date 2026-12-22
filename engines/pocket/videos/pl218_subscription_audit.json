@@ -1,0 +1,129 @@
+{
+ "slug": "pl218_subscription_audit",
+ "title": "Your Subscriptions Cost More Than You Think | Subscription Audit #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Fifteen dollars a month doesn't sound like much. But how many of those do you have?",
+   "kicker": "MONEY QUESTION",
+   "big": "$15",
+   "sub": "a month each",
+   "sub_at": "month",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "x HOW MANY?",
+     "color": "green",
+     "at": "many"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Say you have six subscriptions at fifteen dollars each. That's ninety dollars a month.",
+   "kicker": "DO THE MATH",
+   "lines": [
+    {
+     "text": "6 × $15",
+     "at": "six",
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 90,
+    "prefix": "$",
+    "suffix": "/mo",
+    "at": "ninety",
+    "size": 150
+   }
+  },
+  {
+   "type": "bars",
+   "text": "That's one thousand eighty dollars a year, and five thousand four hundred over five years.",
+   "kicker": "IT ADDS UP",
+   "title": "6 subscriptions at $15",
+   "bars": [
+    {
+     "label": "1 month",
+     "value": 90,
+     "at": "that's",
+     "color": "grey"
+    },
+    {
+     "label": "1 year",
+     "value": 1080,
+     "at": "thousand",
+     "color": "gold"
+    },
+    {
+     "label": "5 years",
+     "value": 5400,
+     "at": "five",
+     "color": "red"
+    }
+   ],
+   "fmt": "money"
+  },
+  {
+   "type": "stat",
+   "text": "Do an audit. Check your bank and card statements and list every subscription.",
+   "kicker": "THE AUDIT",
+   "lines": [
+    {
+     "text": "1. List them all",
+     "at": "list",
+     "size": 76
+    },
+    {
+     "text": "from your statements",
+     "at": "statements",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Then cancel anything you don't use every week. Cutting just two of them saves three hundred sixty dollars a year.",
+   "kicker": "THE AUDIT",
+   "lines": [
+    {
+     "text": "2. Cancel what",
+     "at": "cancel",
+     "size": 76,
+     "color": "green"
+    },
+    {
+     "text": "you rarely use",
+     "at": "week",
+     "size": 62
+    },
+    {
+     "text": "Cut 2 = $360 a year",
+     "at": "sixty",
+     "size": 66,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Little charges add up fast. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "$90 a month"
+    },
+    {
+     "text": "$1,080 a year",
+     "at": "Little"
+    },
+    {
+     "text": "Cancel what you don't use",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

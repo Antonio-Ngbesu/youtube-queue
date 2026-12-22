@@ -1,0 +1,166 @@
+{
+ "slug": "pl213_401k_match",
+ "title": "401(k) Match Explained: The Free Money Most People Miss #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Your employer might be offering you free money every year, and lots of people leave it on the table.",
+   "kicker": "MONEY QUESTION",
+   "big": "FREE MONEY",
+   "sub": "from your employer",
+   "sub_at": "employer",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "401(k) MATCH",
+     "color": "green",
+     "at": "table"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "A 401 k match means your employer adds money to your retirement account when you contribute.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "THE MATCH"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "EMPLOYER ADDS MONEY",
+     "at": "adds",
+     "color": "gold"
+    },
+    {
+     "text": "WHEN YOU PUT IN",
+     "at": "contribute",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Example: you earn fifty thousand and put in four percent, two thousand dollars. With a full match up to four percent, your employer adds two thousand more.",
+   "kicker": "EXAMPLE",
+   "title": "$50,000 salary, 4% match",
+   "bars": [
+    {
+     "label": "You",
+     "value": 2000,
+     "at": "two",
+     "color": "gold"
+    },
+    {
+     "label": "You + match",
+     "value": 4000,
+     "at": "more",
+     "color": "green"
+    }
+   ],
+   "fmt": "money",
+   "delta": true,
+   "note": {
+    "text": "Per year",
+    "at": "employer"
+   }
+  },
+  {
+   "type": "line",
+   "text": "Over thirty years at an example seven percent, you alone reach about two hundred three thousand. With the match, about four hundred seven thousand.",
+   "kicker": "OVER 30 YEARS",
+   "title": "Yearly deposits at 7%",
+   "series": [
+    {
+     "name": "With match",
+     "color": "green",
+     "values": [
+      0,
+      23864,
+      57695,
+      105654,
+      173642,
+      270024,
+      406657
+     ]
+    },
+    {
+     "name": "You alone",
+     "color": "grey",
+     "values": [
+      0,
+      11932,
+      28847,
+      52827,
+      86821,
+      135012,
+      203328
+     ]
+    }
+   ],
+   "x_labels": [
+    "0",
+    "15y",
+    "30y"
+   ],
+   "y_fmt": "money",
+   "counters": [
+    {
+     "label": "YOU ALONE",
+     "series": 1
+    },
+    {
+     "label": "WITH MATCH",
+     "series": 0
+    }
+   ],
+   "start_at": "thirty",
+   "end_at": "seven",
+   "end_chip": {
+    "text": "Double the money",
+    "at": "seven"
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example: 7% average return, monthly deposits. Not guaranteed."
+  },
+  {
+   "type": "stat",
+   "text": "Match rules differ by employer, so check your plan and try to put in at least enough to get the full match.",
+   "kicker": "THE LESSON",
+   "lines": [
+    {
+     "text": "Check your plan",
+     "at": "check",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "Get the full match",
+     "at": "full",
+     "size": 80,
+     "color": "green"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "For education only. Not financial advice."
+  },
+  {
+   "type": "end",
+   "text": "Don't leave free money behind. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Employer adds money"
+    },
+    {
+     "text": "Can double your deposits",
+     "at": "Don't"
+    },
+    {
+     "text": "Get the full match",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

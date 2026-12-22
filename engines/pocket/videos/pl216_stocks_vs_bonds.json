@@ -1,0 +1,121 @@
+{
+ "slug": "pl216_stocks_vs_bonds",
+ "title": "Stocks vs Bonds Explained in Under a Minute #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Stocks and bonds are the two basic building blocks of investing. What's the difference?",
+   "kicker": "MONEY QUESTION",
+   "big": "STOCKS vs BONDS",
+   "sub": "what's the difference?",
+   "sub_at": "difference",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "OWN",
+     "color": "green",
+     "at": "stocks"
+    },
+    {
+     "text": "LEND",
+     "color": "white",
+     "at": "bonds"
+    }
+   ],
+   "big_size": 110
+  },
+  {
+   "type": "stat",
+   "text": "A stock means you own a small piece of a company. If the company grows, your share can grow too.",
+   "kicker": "STOCKS",
+   "lines": [
+    {
+     "text": "Stock = you own",
+     "at": "own",
+     "size": 86,
+     "color": "green"
+    },
+    {
+     "text": "a piece of a company",
+     "at": "piece",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "A bond means you lend money to a company or government. They pay you interest and give the money back later.",
+   "kicker": "BONDS",
+   "lines": [
+    {
+     "text": "Bond = you lend",
+     "at": "lend",
+     "size": 86,
+     "color": "gold"
+    },
+    {
+     "text": "they pay interest",
+     "at": "interest",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Over long periods, stocks have usually grown more, but they swing up and down a lot. Bonds tend to be steadier, with lower returns.",
+   "kicker": "THE TRADE-OFF",
+   "lines": [
+    {
+     "text": "Stocks: more growth",
+     "at": "grown",
+     "size": 66,
+     "color": "green"
+    },
+    {
+     "text": "but bigger swings",
+     "at": "swing",
+     "size": 66
+    },
+    {
+     "text": "Bonds: steadier",
+     "at": "steadier",
+     "size": 66,
+     "color": "gold"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "Past results don't guarantee future returns. Education only."
+  },
+  {
+   "type": "stat",
+   "text": "That's why many investors hold a mix of both.",
+   "kicker": "THE MIX",
+   "lines": [
+    {
+     "text": "A mix of both",
+     "at": "mix",
+     "size": 96,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Own with stocks, lend with bonds. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Stocks: you own"
+    },
+    {
+     "text": "Bonds: you lend",
+     "at": "Own"
+    },
+    {
+     "text": "Many hold a mix",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

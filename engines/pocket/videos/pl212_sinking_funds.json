@@ -1,0 +1,130 @@
+{
+ "slug": "pl212_sinking_funds",
+ "title": "Sinking Funds: The Budget Trick for Bills You Know Are Coming #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Holiday gifts, car repairs, insurance. These bills aren't surprises, so why do they always wreck your budget?",
+   "kicker": "MONEY QUESTION",
+   "big": "SURPRISE?",
+   "sub": "you knew it was coming",
+   "sub_at": "budget",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "SINKING FUNDS",
+     "color": "green",
+     "at": "wreck"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "A sinking fund means saving a little every month for a big expense you know is coming.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "SINKING FUND"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "A LITTLE EACH MONTH",
+     "at": "little",
+     "color": "gold"
+    },
+    {
+     "text": "FOR A KNOWN BILL",
+     "at": "know",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Example: you spend twelve hundred dollars on gifts each year. Divide by twelve, and that's one hundred dollars a month.",
+   "kicker": "EXAMPLE",
+   "lines": [
+    {
+     "text": "$1,200 a year ÷ 12",
+     "at": "twelve",
+     "size": 70,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 100,
+    "prefix": "$",
+    "suffix": "/mo",
+    "at": "hundred",
+    "label": "set aside for gifts",
+    "size": 150
+   }
+  },
+  {
+   "type": "stat",
+   "text": "When December comes, the money is already waiting. No credit card, no stress.",
+   "kicker": "THE RESULT",
+   "lines": [
+    {
+     "text": "Money ready",
+     "at": "waiting",
+     "size": 90,
+     "color": "green"
+    },
+    {
+     "text": "No card debt",
+     "at": "credit",
+     "size": 80,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Make one for each big expense: car, insurance, travel, even a new phone.",
+   "kicker": "MAKE A FEW",
+   "lines": [
+    {
+     "text": "Car repairs",
+     "at": "car",
+     "size": 66
+    },
+    {
+     "text": "Insurance",
+     "at": "insurance",
+     "size": 66
+    },
+    {
+     "text": "Travel",
+     "at": "travel",
+     "size": 66
+    },
+    {
+     "text": "New phone",
+     "at": "phone",
+     "size": 66,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Big bills get small when you plan ahead. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Pick the big expense"
+    },
+    {
+     "text": "Divide by the months",
+     "at": "Big"
+    },
+    {
+     "text": "Save it every month",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

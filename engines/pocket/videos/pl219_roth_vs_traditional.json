@@ -1,0 +1,125 @@
+{
+ "slug": "pl219_roth_vs_traditional",
+ "title": "Roth vs Traditional IRA: Pay Tax Now or Later? #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Roth or traditional? It comes down to one question: pay tax now, or pay it later?",
+   "kicker": "MONEY QUESTION",
+   "big": "NOW or LATER?",
+   "sub": "when do you pay tax?",
+   "sub_at": "tax",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "ROTH",
+     "color": "green",
+     "at": "roth"
+    },
+    {
+     "text": "TRADITIONAL",
+     "color": "white",
+     "at": "traditional"
+    }
+   ],
+   "big_size": 120
+  },
+  {
+   "type": "stat",
+   "text": "Traditional: your contribution may be tax deductible now, but you pay income tax when you withdraw in retirement.",
+   "kicker": "TRADITIONAL",
+   "lines": [
+    {
+     "text": "Tax break now",
+     "at": "now",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "taxed later",
+     "at": "withdraw",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Example: in a twenty-two percent tax bracket, deducting one thousand dollars could save about two hundred twenty dollars this year.",
+   "kicker": "EXAMPLE",
+   "lines": [
+    {
+     "text": "$1,000 deducted at 22%",
+     "at": "twenty-two",
+     "size": 62
+    }
+   ],
+   "big": {
+    "from": 0,
+    "to": 220,
+    "prefix": "$",
+    "at": "two",
+    "label": "tax saved this year",
+    "size": 160
+   },
+   "disclaimer": true,
+   "disclaimer_text": "Example only. Deduction rules depend on income and plan."
+  },
+  {
+   "type": "stat",
+   "text": "Roth: you pay tax now, but qualified withdrawals in retirement are tax free, growth included.",
+   "kicker": "ROTH",
+   "lines": [
+    {
+     "text": "Taxed now",
+     "at": "now",
+     "size": 80
+    },
+    {
+     "text": "tax-free later",
+     "at": "free",
+     "size": 80,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Many people pick Roth if they expect a higher tax rate later, and traditional if they expect a lower one. Limits and rules change, so check the current ones.",
+   "kicker": "HOW PEOPLE CHOOSE",
+   "lines": [
+    {
+     "text": "Higher tax later? Roth",
+     "at": "higher",
+     "size": 60,
+     "color": "green"
+    },
+    {
+     "text": "Lower tax later? Traditional",
+     "at": "lower",
+     "size": 58,
+     "color": "gold"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "For education only. Not tax or financial advice."
+  },
+  {
+   "type": "end",
+   "text": "Now or later, both help you save. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Traditional: tax later"
+    },
+    {
+     "text": "Roth: tax now",
+     "at": "Now"
+    },
+    {
+     "text": "Check current limits",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

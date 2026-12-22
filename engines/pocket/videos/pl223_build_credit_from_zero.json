@@ -1,0 +1,113 @@
+{
+ "slug": "pl223_build_credit_from_zero",
+ "title": "How to Build Credit From Zero: 3 Beginner Steps #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "No credit history? You need credit to get credit. Here's how people break that loop.",
+   "kicker": "MONEY QUESTION",
+   "big": "NO CREDIT?",
+   "sub": "here's how to start",
+   "sub_at": "history",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "3 WAYS",
+     "color": "green",
+     "at": "loop"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "One: a secured credit card. You put down a deposit, like two hundred dollars, and that's usually your limit.",
+   "kicker": "WAY 1",
+   "lines": [
+    {
+     "text": "Secured card",
+     "at": "secured",
+     "size": 90,
+     "color": "green"
+    },
+    {
+     "text": "deposit = your limit",
+     "at": "deposit",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Two: become an authorized user on a family member's card with a good payment record.",
+   "kicker": "WAY 2",
+   "lines": [
+    {
+     "text": "Authorized user",
+     "at": "authorized",
+     "size": 86,
+     "color": "gold"
+    },
+    {
+     "text": "on a trusted card",
+     "at": "family",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Three: a credit builder loan, where your payments are reported and you get the money at the end.",
+   "kicker": "WAY 3",
+   "lines": [
+    {
+     "text": "Credit builder loan",
+     "at": "builder",
+     "size": 76,
+     "color": "green"
+    },
+    {
+     "text": "payments get reported",
+     "at": "reported",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Whichever you use, pay on time every month and keep balances low. Your score builds over months, not days.",
+   "kicker": "THE KEY",
+   "lines": [
+    {
+     "text": "Pay on time",
+     "at": "time",
+     "size": 90,
+     "color": "green"
+    },
+    {
+     "text": "Keep balances low",
+     "at": "low",
+     "size": 80,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Start small, stay steady. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Secured card"
+    },
+    {
+     "text": "Authorized user",
+     "at": "Start"
+    },
+    {
+     "text": "Credit builder loan",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

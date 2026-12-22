@@ -1,0 +1,126 @@
+{
+ "slug": "pl211_minimum_payment_trap",
+ "title": "The Minimum Payment Trap: Why Your Card Takes Years to Pay Off #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "You owe two thousand dollars on a credit card and only pay fifty a month. How long until it's gone?",
+   "kicker": "MONEY QUESTION",
+   "big": "$2,000",
+   "sub": "paying $50 a month",
+   "sub_at": "fifty",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "HOW LONG?",
+     "color": "green",
+     "at": "long"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "Say the card charges an example rate of twenty-two percent a year. Interest is added every month on what's left.",
+   "kicker": "THE SETUP",
+   "title_lines": [
+    "22% APR"
+   ],
+   "icon": "up",
+   "chips": [
+    {
+     "text": "EXAMPLE RATE",
+     "at": "example",
+     "color": "gold"
+    },
+    {
+     "text": "INTEREST EVERY MONTH",
+     "at": "month",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Paying fifty a month takes seventy-three months, about six years. Paying one hundred fifty takes just sixteen months.",
+   "kicker": "MONTHS TO PAY OFF",
+   "title": "$2,000 at 22% APR",
+   "bars": [
+    {
+     "label": "$50/mo",
+     "value": 73,
+     "at": "fifty",
+     "color": "red"
+    },
+    {
+     "label": "$150/mo",
+     "value": 16,
+     "at": "hundred",
+     "color": "green"
+    }
+   ],
+   "fmt": "plain",
+   "grow_from_prev": false,
+   "note": {
+    "text": "Months until $0 owed",
+    "at": "sixteen"
+   }
+  },
+  {
+   "type": "stat",
+   "text": "The slow way costs about one thousand six hundred thirty-eight dollars in interest. The faster way, about three hundred fifteen.",
+   "kicker": "INTEREST PAID",
+   "lines": [
+    {
+     "text": "$50/mo: $1,638",
+     "at": "thousand",
+     "size": 72,
+     "color": "red"
+    },
+    {
+     "text": "$150/mo: $315",
+     "at": "fifteen",
+     "size": 72,
+     "color": "green"
+    }
+   ],
+   "disclaimer": true,
+   "disclaimer_text": "Example: 22% APR, fixed payments, no new purchases."
+  },
+  {
+   "type": "stat",
+   "text": "Minimum payments keep you in debt for years. Pay as much above the minimum as you can.",
+   "kicker": "THE LESSON",
+   "lines": [
+    {
+     "text": "Pay more",
+     "at": "much",
+     "size": 100,
+     "color": "gold"
+    },
+    {
+     "text": "than the minimum",
+     "at": "minimum",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Every extra dollar shortens the debt. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "$50/mo: about 6 years"
+    },
+    {
+     "text": "$150/mo: 16 months",
+     "at": "Every"
+    },
+    {
+     "text": "Pay above the minimum",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

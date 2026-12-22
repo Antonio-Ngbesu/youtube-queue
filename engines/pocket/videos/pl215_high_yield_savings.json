@@ -1,0 +1,118 @@
+{
+ "slug": "pl215_high_yield_savings",
+ "title": "High-Yield Savings vs Regular Savings: The Difference on $10,000 #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Your savings account could be earning almost nothing. Here's what a higher rate can mean.",
+   "kicker": "MONEY QUESTION",
+   "big": "SAVINGS",
+   "sub": "are yours earning?",
+   "sub_at": "nothing",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "RATE MATTERS",
+     "color": "green",
+     "at": "rate"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "A high-yield savings account pays a higher interest rate than many regular savings accounts. Your money still sits safely in savings.",
+   "kicker": "WHAT IS IT?",
+   "title_lines": [
+    "HIGH-YIELD",
+    "SAVINGS"
+   ],
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "HIGHER RATE",
+     "at": "higher",
+     "color": "gold"
+    },
+    {
+     "text": "STILL SAVINGS",
+     "at": "safely",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Example: ten thousand dollars for one year. At half a percent, you earn fifty dollars. At four percent, you earn four hundred.",
+   "kicker": "ONE YEAR ON $10,000",
+   "title": "Example yearly rates",
+   "bars": [
+    {
+     "label": "0.5%",
+     "value": 50,
+     "at": "fifty",
+     "color": "grey"
+    },
+    {
+     "label": "4%",
+     "value": 400,
+     "at": "four",
+     "color": "green"
+    }
+   ],
+   "fmt": "money",
+   "delta": true,
+   "disclaimer": true,
+   "disclaimer_text": "Example rates. Real rates change often."
+  },
+  {
+   "type": "stat",
+   "text": "Rates go up and down over time, so compare them now and then. In the US, look for FDIC insurance at banks or NCUA at credit unions.",
+   "kicker": "WHAT TO CHECK",
+   "lines": [
+    {
+     "text": "Rates change",
+     "at": "rates",
+     "size": 80,
+     "color": "gold"
+    },
+    {
+     "text": "FDIC or NCUA insured",
+     "at": "insurance",
+     "size": 64,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "Same money, same safety, just a better rate. That's an easy win for your emergency fund.",
+   "kicker": "THE LESSON",
+   "lines": [
+    {
+     "text": "Easy win",
+     "at": "easy",
+     "size": 100,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Make your savings work harder. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "Compare savings rates"
+    },
+    {
+     "text": "Check the insurance",
+     "at": "Make"
+    },
+    {
+     "text": "Let interest add up",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}

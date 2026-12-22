@@ -289,6 +289,9 @@ def draw_caption(img, groups, t):
     d = ImageDraw.Draw(img); f = F(FB, 78)
     words = [(w.strip().upper(), ws, we) for w, ws, we in g]
     sp = 22; widths = [d.textlength(w, font=f) for w, _, _ in words]; total = sum(widths) + sp * (len(words) - 1)
+    if total > W - 100:  # shrink long caption groups so they never run off the frame
+        sz = max(44, int(78 * (W - 100) / total)); f = F(FB, sz); sp = 22 * sz / 78
+        widths = [d.textlength(w, font=f) for w, _, _ in words]; total = sum(widths) + sp * (len(words) - 1)
     x = W / 2 - total / 2; y = 1440
     k = pop(t, g[0][1] - 0.05, 0.18); yy = y + (1 - min(k, 1)) * 30
     for (w, ws, we), wd in zip(words, widths):

@@ -1,0 +1,147 @@
+{
+ "slug": "pl224_zero_based_budget",
+ "title": "Zero-Based Budget: Give Every Dollar a Job #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "New year, new budget. What if every single dollar you earn had a job?",
+   "kicker": "MONEY QUESTION",
+   "big": "EVERY $",
+   "sub": "gets a job",
+   "sub_at": "dollar",
+   "stickman": "think",
+   "cards": [
+    {
+     "text": "ZERO-BASED BUDGET",
+     "color": "green",
+     "at": "job"
+    }
+   ]
+  },
+  {
+   "type": "concept",
+   "text": "In a zero-based budget, income minus everything you plan to spend, save and pay off equals zero.",
+   "kicker": "THE IDEA",
+   "title_lines": [
+    "INCOME − PLAN",
+    "= $0 LEFT"
+   ],
+   "title_size": 90,
+   "icon": "coins",
+   "chips": [
+    {
+     "text": "SPEND, SAVE, PAY OFF",
+     "at": "spend",
+     "color": "gold"
+    },
+    {
+     "text": "NOTHING UNASSIGNED",
+     "at": "equals",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "text": "Example: four thousand a month. Rent fourteen hundred, food six hundred, savings six hundred, transport four hundred.",
+   "kicker": "EXAMPLE: $4,000 INCOME",
+   "title": "Every dollar assigned",
+   "bars": [
+    {
+     "label": "Rent",
+     "value": 1400,
+     "at": "rent",
+     "color": "blue"
+    },
+    {
+     "label": "Food",
+     "value": 600,
+     "at": "food",
+     "color": "blue"
+    },
+    {
+     "label": "Save",
+     "value": 600,
+     "at": "savings",
+     "color": "green"
+    },
+    {
+     "label": "Travel",
+     "value": 400,
+     "at": "transport",
+     "color": "blue"
+    }
+   ],
+   "fmt": "money",
+   "grow_from_prev": false
+  },
+  {
+   "type": "stat",
+   "text": "Then debt four hundred, bills three hundred and fun three hundred. That's all four thousand, with zero left over.",
+   "kicker": "THE REST",
+   "lines": [
+    {
+     "text": "Debt $400",
+     "at": "debt",
+     "size": 66
+    },
+    {
+     "text": "Bills $300",
+     "at": "bills",
+     "size": 66
+    },
+    {
+     "text": "Fun $300",
+     "at": "fun",
+     "size": 66,
+     "color": "gold"
+    }
+   ],
+   "big": {
+    "from": 4000,
+    "to": 0,
+    "prefix": "$",
+    "at": "zero",
+    "label": "left unassigned",
+    "size": 150
+   }
+  },
+  {
+   "type": "stat",
+   "text": "Zero doesn't mean broke. Savings counts as a job. It just means nothing is left to drift away.",
+   "kicker": "THE POINT",
+   "lines": [
+    {
+     "text": "Zero ≠ broke",
+     "at": "broke",
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "text": "savings is a job too",
+     "at": "savings",
+     "size": 66,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Tell your money where to go. Follow Pocket Lessons for money, explained simply.",
+   "rows": [
+    {
+     "text": "List your income"
+    },
+    {
+     "text": "Give every dollar a job",
+     "at": "Tell"
+    },
+    {
+     "text": "Income − plan = $0",
+     "at": "follow"
+    }
+   ],
+   "follow_at": "follow"
+  }
+ ]
+}
