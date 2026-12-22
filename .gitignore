@@ -1,0 +1,4 @@
+# Local render artifacts (never commit)
+**/tts/
+**/out/
+__pycache__/
